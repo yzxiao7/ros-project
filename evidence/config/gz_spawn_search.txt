@@ -1,0 +1,37 @@
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:37:    shooter_model_name = shooter[0]
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:43:    target_model_name = target[1]
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:49:    return shooter_model_name, shooter_name, target_model_name, target_link_name
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:246:        shooter_model_name = data[0]
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:247:        target_model_name = data[2]
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:251:            if target_model_name in self.robots.keys():
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:252:                self.robots[target_model_name].update_hp(-10)
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:253:        if shooter_model_name in self.robots.keys():
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:254:            self.robots[shooter_model_name].record_hit()
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:265:        shooter_model_name = shooter[0]
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:268:        if shooter_model_name not in self.robots.keys():
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:270:        self.robots[shooter_model_name].consume_projectile()
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/scripts/referee_system/simple_competition_1v1.py:272:            self.robots[shooter_model_name].update_hp(-10)
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:8:      x_pose: "4.3"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:9:      y_pose: "3.35"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:10:      z_pose: "1.2"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:15:      x_pose: "10.4"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:16:      y_pose: "4.35"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:17:      z_pose: "1.2"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:23:      x_pose: "6.35"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:24:      y_pose: "7.6"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:25:      z_pose: "0.2"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:30:    #   x_pose: "22.8"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:31:    #   y_pose: "7.6"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:32:    #   z_pose: "0.2"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:38:      x_pose: "-4.8"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:39:      y_pose: "3.5"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:40:      z_pose: "0.28"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:45:    #   x_pose: "4.8"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:46:    #   y_pose: "-3.5"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:47:    #   z_pose: "0.28"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:53:      x_pose: "3.4"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:54:      y_pose: "9.5"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:55:      z_pose: "0.28"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:60:    #   x_pose: "25.6"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:61:    #   y_pose: "6.45"
+src/rmu_gazebo_simulator/rmu_gazebo_simulator/config/gz_world.yaml:62:    #   z_pose: "0.28"

@@ -1,0 +1,11 @@
+--- /home/yzxiao/hw_waypoint_before_comment_fix.py	2026-12-19 12:19:00.281612512 +0800
++++ src/hw-tmp/pb2025_nav_bringup/scripts/waypoint_nav.py	2026-12-19 12:19:00.287612524 +0800
+@@ -26,7 +26,7 @@
+         self.declare_parameter("cmd_vel_topic", "/red_standard_robot1/cmd_vel")
+         self.declare_parameter("tolerance_xy", 0.15)    # 和仿真配置一致
+         self.declare_parameter("tolerance_yaw", 6.28)  # 和仿真配置一致
+-        self.declare_parameter("point_timeout", 60.0)  # 作业规定的硬超时
++        self.declare_parameter("point_timeout", 60.0)  # 本任务统一约定的硬超时（60 s，包含后置稳定确认；配置原文未设置，三项一致，最终由老师确认）
+         self.declare_parameter("settle_time", 2.0)    # 连续稳定多久才确认
+         self.declare_parameter("settle_max_time", 22.0)
+         self.declare_parameter("stable_dxy", 0.08)     # m

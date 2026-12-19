@@ -1,0 +1,18 @@
+[INFO] [1797642268.240506766] [waypoint_runner]: 等待 FollowWaypoints ...
+[INFO] [1797642268.993837304] [waypoint_runner]: 服务就绪，开始路点导航
+[INFO] [1797642268.994210464] [waypoint_runner]: 第 1/4 个路点：x=0.500, y=0.500, yaw=0.000
+[INFO] [1797642268.998046133] [waypoint_runner]: 目标已接收，开始移动
+[INFO] [1797642282.217492729] [waypoint_runner]: FollowWaypoints 返回：status=4, missed=[]；开始确认最终稳定状态
+[WARN] [1797642283.222913663] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642283.223154394] [waypoint_runner]: Action返回时无法获取位姿
+[WARN] [1797642284.241976282] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642285.245213940] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642286.265353390] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642287.286426305] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642288.308171664] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642289.321989802] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642290.328045264] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642291.330441728] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642292.348830258] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642293.367226705] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797642294.384686148] [waypoint_runner]: 获取 map -> chassis 失败："map" passed to lookupTransform argument target_frame does not exist. 

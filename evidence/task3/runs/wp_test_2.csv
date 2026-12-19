@@ -1,0 +1,2 @@
+index,target_x,target_y,target_yaw,actual_x,actual_y,actual_yaw,err_xy,err_yaw,elapsed,result,action_status,missed
+1,0.5,0.5,0.0,0.3684502132647917,0.4655890213000761,2.4004605043655673,0.13597596054143318,2.4004605043655673,12.93,失败（超出容差/动作状态异常）,4,[]

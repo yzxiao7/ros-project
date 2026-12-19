@@ -1,0 +1,793 @@
+[INFO] [launch]: All log files can be found below /home/yzxiao/.ros/log/2026-12-19-11-38-27-727489-yzxiao-virtual-machine-69126
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ign_sim_pointcloud_tool_node-1]: process started with pid [69141]
+[INFO] [static_transform_publisher-2]: process started with pid [69143]
+[INFO] [component_container_isolated-3]: process started with pid [69145]
+[INFO] [pointlio_mapping-4]: process started with pid [69147]
+[INFO] [terrainAnalysis-5]: process started with pid [69149]
+[INFO] [terrainAnalysisExt-6]: process started with pid [69151]
+[INFO] [joy_node-7]: process started with pid [69165]
+[INFO] [pb_teleop_twist_joy_node-8]: process started with pid [69173]
+[INFO] [rviz2-9]: process started with pid [69175]
+[static_transform_publisher-2] [WARN] [1797651508.860199810] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-2] [INFO] [1797651508.917204206] [test_static_tf]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.200000', '0.000000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'chassis' to 'test_frame'
+[ign_sim_pointcloud_tool_node-1] [INFO] [1797651508.986682384] [red_standard_robot1.ign_sim_pointcloud_tool]: Listening to lidar topic: livox/lidar
+[component_container_isolated-3] [0m[INFO] [1797651509.042188969] [red_standard_robot1.nav2_container]: Load Library: /home/yzxiao/sentry_ws/install/loam_interface/lib/libloam_interface.so[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.069464342] [red_standard_robot1.pb_teleop_twist_joy_node]: Starting Teleop Twist Joy[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.071392945] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<loam_interface::LoamInterfaceNode>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.071424126] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<loam_interface::LoamInterfaceNode>[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099029672] [red_standard_robot1.pb_teleop_twist_joy_node]: Teleop enable button 4.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099062425] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo on button 5.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099068876] [red_standard_robot1.pb_teleop_twist_joy_node]: Teleop enable inverted reverse.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099084453] [red_standard_robot1.pb_teleop_twist_joy_node]: Linear axis x on 1 at scale 2.500000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099090935] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for linear axis x is scale 4.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099095425] [red_standard_robot1.pb_teleop_twist_joy_node]: Linear axis y on 0 at scale 2.500000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099098760] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for linear axis y is scale 4.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099101936] [red_standard_robot1.pb_teleop_twist_joy_node]: Linear axis yaw on 6 at scale 3.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099105204] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for linear axis yaw is scale 6.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099108865] [red_standard_robot1.pb_teleop_twist_joy_node]: Angular axis pitch on 4 at scale -1.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099112422] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for angular axis pitch is scale -1.500000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099116014] [red_standard_robot1.pb_teleop_twist_joy_node]: Angular axis shoot on 5 at scale 1.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099121242] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for angular axis shoot is scale 1.000000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099124180] [red_standard_robot1.pb_teleop_twist_joy_node]: Angular axis yaw on 3 at scale 2.500000.[0m
+[pb_teleop_twist_joy_node-8] [0m[INFO] [1797651509.099127222] [red_standard_robot1.pb_teleop_twist_joy_node]: Turbo for angular axis yaw is scale 3.500000.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/loam_interface' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.128343410] [red_standard_robot1.nav2_container]: Load Library: /home/yzxiao/sentry_ws/install/sensor_scan_generation/lib/libsensor_scan_generation.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.133900493] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<sensor_scan_generation::SensorScanGenerationNode>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.133945897] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<sensor_scan_generation::SensorScanGenerationNode>[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/sensor_scan_generation' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.170900321] [red_standard_robot1.nav2_container]: Load Library: /home/yzxiao/sentry_ws/install/fake_vel_transform/lib/libfake_vel_transform.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.175783020] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<fake_vel_transform::FakeVelTransform>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.175813404] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<fake_vel_transform::FakeVelTransform>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.190351354] [red_standard_robot1.fake_vel_transform]: Start FakeVelTransform![0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/fake_vel_transform' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.214089908] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.220484732] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.220535384] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.248880858] [red_standard_robot1.controller_server]: 
+[component_container_isolated-3] 	controller_server lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.255566344] [red_standard_robot1.controller_server]: Creating controller server[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.311263603] [red_standard_robot1.local_costmap.local_costmap]: 
+[component_container_isolated-3] 	local_costmap lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.311902973] [red_standard_robot1.local_costmap.local_costmap]: Creating Costmap[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.314837756] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/controller_server' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.323344941] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.323391382] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.323394586] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.323397130] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.366168556] [red_standard_robot1.map_server]: 
+[component_container_isolated-3] 	map_server lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.366215269] [red_standard_robot1.map_server]: Creating[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.366538296] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/map_server' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.370707172] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.370742046] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.424847482] [red_standard_robot1.smoother_server]: 
+[component_container_isolated-3] 	smoother_server lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.432272357] [red_standard_robot1.smoother_server]: Creating smoother server[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.432694610] [red_standard_robot1.nav2_container]: Load Library: /home/yzxiao/sentry_ws/install/small_gicp_relocalization/lib/libsmall_gicp_relocalization.so[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/smoother_server' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651509.505614809] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<small_gicp_relocalization::SmallGicpRelocalizationNode>[0m
+[component_container_isolated-3] [0m[INFO] [1797651509.505650935] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<small_gicp_relocalization::SmallGicpRelocalizationNode>[0m
+[rviz2-9] [0m[INFO] [1797651509.795137044] [rviz2]: Stereo is NOT SUPPORTED[0m
+[rviz2-9] [0m[INFO] [1797651509.795204833] [rviz2]: OpenGl version: 3.3 (GLSL 3.3)[0m
+[rviz2-9] [0m[INFO] [1797651509.847583208] [rviz2]: Stereo is NOT SUPPORTED[0m
+[component_container_isolated-3] [0m[INFO] [1797651510.040221492] [red_standard_robot1.small_gicp_relocalization]: Loaded global map with 3787687 points[0m
+[component_container_isolated-3] [0m[INFO] [1797651510.040348817] [red_standard_robot1.small_gicp_relocalization]: odom_to_lidar_odom: translation =  0.16     0 0.256, rpy = 3.06688e-16    0.523599      1.5708[0m
+[pointlio_mapping-4] [0m[INFO] [1797651511.088638282] [ImuProcess]: IMU Initializing: 1.0 %[0m
+[pointlio_mapping-4] [33m[WARN] [1797651511.088707958] [ImuProcess]: reset ImuProcess[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.145964377] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.146467909] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.146476071] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/small_gicp_relocalization' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.188165430] [red_standard_robot1.planner_server]: 
+[component_container_isolated-3] 	planner_server lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.193118148] [red_standard_robot1.planner_server]: Creating[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.234604268] [red_standard_robot1.global_costmap.global_costmap]: 
+[component_container_isolated-3] 	global_costmap lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.235256662] [red_standard_robot1.global_costmap.global_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/planner_server' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.249116968] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.249666704] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.249676419] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.274590888] [red_standard_robot1.lifecycle_manager_localization]: Creating[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.279485025] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/lifecycle_manager_localization' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.282792796] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.287901610] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.287934327] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.305787011] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.306361472] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.306898227] [red_standard_robot1.map_server]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.306960981] [map_io]: Loading yaml file: /home/yzxiao/sentry_ws/install/pb2025_nav_bringup/share/pb2025_nav_bringup/map/simulation/rmuc_2025.yaml[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307139854] [map_io]: resolution: 0.05[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307143503] [map_io]: origin[0]: -3.58[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307163539] [map_io]: origin[1]: -9.44[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307165952] [map_io]: origin[2]: 0[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307168282] [map_io]: free_thresh: 0.25[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307170385] [map_io]: occupied_thresh: 0.65[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307172862] [map_io]: mode: trinary[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307175763] [map_io]: negate: 0[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.307444425] [map_io]: Loading image_file: /home/yzxiao/sentry_ws/install/pb2025_nav_bringup/share/pb2025_nav_bringup/map/simulation/rmuc_2025.pgm[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.322532775] [map_io]: Read map /home/yzxiao/sentry_ws/install/pb2025_nav_bringup/share/pb2025_nav_bringup/map/simulation/rmuc_2025.pgm: 583 X 324 map @ 0.05 m/cell[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.373760730] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.373921887] [red_standard_robot1.map_server]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.374295597] [red_standard_robot1.map_server]: Creating bond (map_server) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.391616531] [red_standard_robot1.behavior_server]: 
+[component_container_isolated-3] 	behavior_server lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/behavior_server' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.406954888] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.409850765] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.409867849] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.446968139] [red_standard_robot1.bt_navigator]: 
+[component_container_isolated-3] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.447011395] [red_standard_robot1.bt_navigator]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/bt_navigator' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.450905538] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.451639135] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.451957871] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.508938331] [red_standard_robot1.lifecycle_manager_localization]: Server map_server connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.508984796] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.508995153] [red_standard_robot1.lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.511715762] [red_standard_robot1.waypoint_follower]: 
+[component_container_isolated-3] 	waypoint_follower lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.512247078] [red_standard_robot1.waypoint_follower]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/waypoint_follower' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.519621530] [red_standard_robot1.nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.520608484] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.520628557] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.564095170] [red_standard_robot1.velocity_smoother]: 
+[component_container_isolated-3] 	velocity_smoother lifecycle node launched. 
+[component_container_isolated-3] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/velocity_smoother' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [0m[INFO] [1797651511.567566310] [red_standard_robot1.nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.567587767] [red_standard_robot1.nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.603257422] [red_standard_robot1.lifecycle_manager_navigation]: Creating[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.616339972] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/red_standard_robot1/lifecycle_manager_navigation' in container 'red_standard_robot1/nav2_container'
+[component_container_isolated-3] [33m[WARN] [1797651511.645769423] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.655266080] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.655303404] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.655437189] [red_standard_robot1.controller_server]: Configuring controller interface[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.656203616] [red_standard_robot1.controller_server]: getting goal checker plugins..[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.656616187] [red_standard_robot1.controller_server]: Controller frequency set to 20.0000Hz[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.656671314] [red_standard_robot1.local_costmap.local_costmap]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.671076653] [red_standard_robot1.local_costmap.local_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.676724691] [red_standard_robot1.local_costmap.local_costmap]: Subscribing to the map topic (/red_standard_robot1/map) with transient local durability[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.685704744] [red_standard_robot1.local_costmap.local_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.685752282] [red_standard_robot1.local_costmap.local_costmap]: Using plugin "intensity_voxel_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.687042306] [red_standard_robot1.local_costmap.local_costmap]: Subscribed to Topics: terrain_map[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.708102131] [red_standard_robot1.local_costmap.local_costmap]: Initialized plugin "intensity_voxel_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.708136492] [red_standard_robot1.local_costmap.local_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.720932649] [red_standard_robot1.local_costmap.local_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.757149274] [red_standard_robot1.local_costmap.local_costmap]: StaticLayer: Resizing static layer to 583 X 324 at 0.050000 m/pix[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.757254030] [red_standard_robot1.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.758526195] [red_standard_robot1.controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.759042516] [red_standard_robot1.controller_server]: Controller Server has general_goal_checker  goal checkers available.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.760059398] [red_standard_robot1.controller_server]: Created controller : FollowPath of type pb_omni_pid_pursuit_controller::OmniPidPursuitController[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.770947632] [red_standard_robot1.controller_server]: Controller Server has FollowPath  controllers available.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.783754043] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.783919672] [red_standard_robot1.smoother_server]: Configuring smoother server[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.813180301] [red_standard_robot1.smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.814557595] [red_standard_robot1.smoother_server]: Smoother Server has simple_smoother  smoothers available.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.829098177] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.829227526] [red_standard_robot1.planner_server]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.829264557] [red_standard_robot1.global_costmap.global_costmap]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.843059942] [red_standard_robot1.global_costmap.global_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.844081877] [red_standard_robot1.global_costmap.global_costmap]: Subscribing to the map topic (/red_standard_robot1/map) with transient local durability[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.847622200] [red_standard_robot1.global_costmap.global_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.847650726] [red_standard_robot1.global_costmap.global_costmap]: Using plugin "intensity_voxel_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.848569778] [red_standard_robot1.global_costmap.global_costmap]: Subscribed to Topics: terrain_map_ext[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.863826484] [red_standard_robot1.global_costmap.global_costmap]: Initialized plugin "intensity_voxel_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.863863109] [red_standard_robot1.global_costmap.global_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.864761203] [red_standard_robot1.global_costmap.global_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.880745137] [red_standard_robot1.planner_server]: Created global planner plugin GridBased of type nav2_theta_star_planner/ThetaStarPlanner[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.883937131] [red_standard_robot1.planner_server]: Planner Server has GridBased  planners available.[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.894803340] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.895298647] [red_standard_robot1.behavior_server]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.917021461] [red_standard_robot1.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 583 X 324 at 0.050000 m/pix[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.920252127] [red_standard_robot1.behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.921060503] [red_standard_robot1.behavior_server]: Configuring spin[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.941180970] [red_standard_robot1.behavior_server]: Creating behavior plugin backup of type pb_nav2_behaviors/BackUpFreeSpace[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.944494242] [red_standard_robot1.behavior_server]: Configuring backup[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.976382859] [red_standard_robot1.behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading[0m
+[component_container_isolated-3] [0m[INFO] [1797651511.979481389] [red_standard_robot1.behavior_server]: Configuring drive_on_heading[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.004281817] [red_standard_robot1.behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.007914349] [red_standard_robot1.behavior_server]: Configuring assisted_teleop[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.047743323] [red_standard_robot1.behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.048422607] [red_standard_robot1.behavior_server]: Configuring wait[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.059830995] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.060397639] [red_standard_robot1.bt_navigator]: Configuring[0m
+[rviz2-9] [0m[INFO] [1797651512.110153394] [rviz2]: Trying to create a map of size 583 x 324 using 1 swatches[0m
+[rviz2-9] [31m[ERROR] [1797651512.119012508] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+[rviz2-9] active samplers with a different type refer to the same texture image unit[0m
+[component_container_isolated-3] [33m[WARN] [1797651512.146249300] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.215773926] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.216755298] [red_standard_robot1.waypoint_follower]: Configuring[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.257537223] [red_standard_robot1.waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.261898041] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.262045835] [red_standard_robot1.velocity_smoother]: Configuring velocity smoother[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.276172942] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.277811819] [red_standard_robot1.controller_server]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.277851920] [red_standard_robot1.local_costmap.local_costmap]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.277864395] [red_standard_robot1.local_costmap.local_costmap]: Checking transform[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.277889513] [red_standard_robot1.local_costmap.local_costmap]: Timed out waiting for transform from gimbal_yaw_fake to odom to become available, tf error: Could not find a connection between 'odom' and 'gimbal_yaw_fake' because they are not part of the same tree.Tf has two or more unconnected trees.[0m
+[component_container_isolated-3] [33m[WARN] [1797651512.645777024] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651512.780134682] [red_standard_robot1.local_costmap.local_costmap]: Timed out waiting for transform from gimbal_yaw_fake to odom to become available, tf error: Could not find a connection between 'odom' and 'gimbal_yaw_fake' because they are not part of the same tree.Tf has two or more unconnected trees.[0m
+[component_container_isolated-3] [33m[WARN] [1797651513.145764604] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651513.277963564] [red_standard_robot1.local_costmap.local_costmap]: Timed out waiting for transform from gimbal_yaw_fake to odom to become available, tf error: Could not find a connection between 'odom' and 'gimbal_yaw_fake' because they are not part of the same tree.Tf has two or more unconnected trees.[0m
+[pointlio_mapping-4] [0m[INFO] [1797651513.380344882] [ImuProcess]: IMU Initializing: 11.0 %[0m
+[component_container_isolated-3] [33m[WARN] [1797651513.647257518] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651513.777944423] [red_standard_robot1.local_costmap.local_costmap]: Timed out waiting for transform from gimbal_yaw_fake to odom to become available, tf error: Could not find a connection between 'odom' and 'gimbal_yaw_fake' because they are not part of the same tree.Tf has two or more unconnected trees.[0m
+[pointlio_mapping-4] [0m[INFO] [1797651513.958637973] [ImuProcess]: IMU Initializing: 61.0 %[0m
+[pointlio_mapping-4] [0m[INFO] [1797651513.958670505] [ImuProcess]: IMU Initializing: 100.0 %[0m
+[pointlio_mapping-4] lidar_type: 2
+[pointlio_mapping-4] ~~~~/home/yzxiao/sentry_ws/src/pb2025_sentry_nav/point_lio/ file opened
+[pointlio_mapping-4] first imu time: 0.755000
+[component_container_isolated-3] [33m[WARN] [1797651514.146207857] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.279407004] [red_standard_robot1.local_costmap.local_costmap]: Timed out waiting for transform from gimbal_yaw_fake to odom to become available, tf error: Could not find a connection between 'odom' and 'gimbal_yaw_fake' because they are not part of the same tree.Tf has two or more unconnected trees.[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.778065301] [red_standard_robot1.local_costmap.local_costmap]: start[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.881245652] [red_standard_robot1.controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::OmniPidPursuitController[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.881381827] [red_standard_robot1.controller_server]: Creating bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.997942415] [red_standard_robot1.lifecycle_manager_navigation]: Server controller_server connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.997987876] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.998964756] [red_standard_robot1.smoother_server]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651514.999001868] [red_standard_robot1.smoother_server]: Creating bond (smoother_server) to lifecycle manager.[0m
+[rviz2-9] [0m[INFO] [1797651515.060028619] [rviz2]: Trying to create a map of size 100 x 100 using 1 swatches[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.117368145] [red_standard_robot1.lifecycle_manager_navigation]: Server smoother_server connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.117487416] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.117894374] [red_standard_robot1.planner_server]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.117941460] [red_standard_robot1.global_costmap.global_costmap]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.117949668] [red_standard_robot1.global_costmap.global_costmap]: Checking transform[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.118063415] [red_standard_robot1.global_costmap.global_costmap]: start[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.374924507] [red_standard_robot1.planner_server]: Activating plugin GridBased of type nav2_theta_star_planner[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.387120945] [red_standard_robot1.planner_server]: Creating bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503173865] [red_standard_robot1.lifecycle_manager_navigation]: Server planner_server connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503225589] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503569369] [red_standard_robot1.behavior_server]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503588793] [red_standard_robot1.behavior_server]: Activating spin[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503609819] [red_standard_robot1.behavior_server]: Activating backup[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503644919] [red_standard_robot1.behavior_server]: Activating drive_on_heading[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503652521] [red_standard_robot1.behavior_server]: Activating assisted_teleop[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503659673] [red_standard_robot1.behavior_server]: Activating wait[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.503670453] [red_standard_robot1.behavior_server]: Creating bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.610447514] [red_standard_robot1.lifecycle_manager_navigation]: Server behavior_server connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.610495569] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.611103406] [red_standard_robot1.bt_navigator]: Activating[0m
+[rviz2-9] [0m[INFO] [1797651515.613168524] [rviz2]: Trying to create a map of size 583 x 324 using 1 swatches[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.755369668] [red_standard_robot1.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.871721582] [red_standard_robot1.lifecycle_manager_navigation]: Server bt_navigator connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.871791552] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.876196577] [red_standard_robot1.waypoint_follower]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651515.876247355] [red_standard_robot1.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.020815832] [red_standard_robot1.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.020894038] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.021429368] [red_standard_robot1.velocity_smoother]: Activating[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.021514225] [red_standard_robot1.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.139120991] [red_standard_robot1.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.139161800] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m[0m
+[component_container_isolated-3] [0m[INFO] [1797651516.139167148] [red_standard_robot1.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-3] [33m[WARN] [1797651516.146193814] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651517.145960857] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651519.145870976] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651519.647809120] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651520.145882414] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651523.645955580] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651524.239118765] [red_standard_robot1.waypoint_follower]: Received follow waypoint request with 1 waypoints.[0m
+[component_container_isolated-3] [0m[INFO] [1797651524.239441960] [red_standard_robot1.bt_navigator]: Begin navigating from current location (0.00, -0.01) to (0.50, 0.50)[0m
+[component_container_isolated-3] [0m[INFO] [1797651524.259970743] [red_standard_robot1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-3] [33m[WARN] [1797651524.260025536] [red_standard_robot1.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.[0m
+[component_container_isolated-3] [33m[WARN] [1797651524.648764550] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651524.660416671] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651525.011739598] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651525.360449069] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651525.710625331] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651526.060387665] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651526.460391360] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651526.646000075] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651526.810390628] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651527.145962643] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651527.161325213] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651527.511343634] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651527.860404515] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651528.145971021] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651528.210389268] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651528.613083446] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651528.645984083] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651528.960388124] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651529.310391403] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651529.665644578] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651530.013822657] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651530.360694033] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651530.646003658] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651530.760984214] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651531.110399023] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651531.146009230] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651531.460425075] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651531.646756808] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651531.811741516] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651532.146034615] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651532.160925910] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651532.510634767] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651532.910731201] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651533.260405897] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651533.610433063] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651533.960642924] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651534.310387262] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651534.646595240] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651534.660435028] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651535.010391180] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651535.146938445] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651535.410424612] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651535.511232534] [red_standard_robot1.controller_server]: Reached the goal![0m
+[component_container_isolated-3] [0m[INFO] [1797651535.549650696] [red_standard_robot1.bt_navigator]: Goal succeeded[0m
+[component_container_isolated-3] [0m[INFO] [1797651536.239258323] [red_standard_robot1.waypoint_follower]: Succeeded processing waypoint 0, processing waypoint task execution[0m
+[component_container_isolated-3] [0m[INFO] [1797651536.239316795] [red_standard_robot1.waypoint_follower]: Arrived at 0'th waypoint, sleeping for 200 milliseconds[0m
+[component_container_isolated-3] [33m[WARN] [1797651536.646075038] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651538.126642319] [red_standard_robot1.waypoint_follower]: Task execution at waypoint 0 succeeded[0m
+[component_container_isolated-3] [0m[INFO] [1797651538.126687755] [red_standard_robot1.waypoint_follower]: Handled task execution on waypoint 0, moving to next.[0m
+[component_container_isolated-3] [0m[INFO] [1797651538.126694535] [red_standard_robot1.waypoint_follower]: Completed all 1 waypoints requested.[0m
+[component_container_isolated-3] [33m[WARN] [1797651538.146082271] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651538.647570416] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651539.146095660] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651539.646121524] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651540.646758010] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651542.146108053] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651543.650949567] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651544.146153664] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651545.148770870] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651546.146245780] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651547.149772825] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651548.148865020] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651548.646218024] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651549.146190718] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651549.646783768] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651550.646631262] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651551.150595602] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651551.646497518] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651553.146270440] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651554.146277416] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651554.646286886] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651556.146303279] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651556.647042361] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651557.146813440] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651557.219426724] [red_standard_robot1.waypoint_follower]: Received follow waypoint request with 1 waypoints.[0m
+[component_container_isolated-3] [0m[INFO] [1797651557.220614753] [red_standard_robot1.bt_navigator]: Begin navigating from current location (0.51, 0.47) to (2.00, 0.50)[0m
+[component_container_isolated-3] [0m[INFO] [1797651557.222076254] [red_standard_robot1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-3] [0m[INFO] [1797651557.622632432] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651557.647783077] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651557.972549645] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651558.149806588] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651558.323771219] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651558.647811597] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651558.672235415] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651559.022296974] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651559.146303458] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651559.372194551] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651559.646343483] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651559.772626272] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651560.122195640] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651560.146758797] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651560.472158430] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651560.646386586] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651560.822195284] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651561.173694708] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651561.523484379] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651561.646374283] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651561.923350532] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651562.146382234] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651562.274740365] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651562.622195293] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651562.646386696] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651562.973545986] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651563.322848814] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651563.724896259] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651564.072212443] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651564.146366600] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651564.423445718] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651564.646394760] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651564.772197531] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651565.122217708] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651565.146415887] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651565.472193058] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651565.872197508] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651566.222232413] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651566.572195521] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651566.922431320] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651567.146754489] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651567.272197624] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651567.622334233] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651567.646853227] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651568.022195835] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651568.150647059] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651568.372634410] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651568.722194519] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651569.072195180] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651569.146395424] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651569.422194240] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651569.822199246] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651570.146752514] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651570.173823884] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651570.522198364] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651570.646432816] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651570.873691246] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651571.146468229] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651571.227372071] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651571.572190281] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651571.646520449] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651571.922192471] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651572.146492011] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651572.322314207] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651572.553906974] [red_standard_robot1.controller_server]: Reached the goal![0m
+[component_container_isolated-3] [0m[INFO] [1797651572.591294309] [red_standard_robot1.bt_navigator]: Goal succeeded[0m
+[component_container_isolated-3] [33m[WARN] [1797651573.146558218] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651573.269629871] [red_standard_robot1.waypoint_follower]: Succeeded processing waypoint 0, processing waypoint task execution[0m
+[component_container_isolated-3] [0m[INFO] [1797651573.269669985] [red_standard_robot1.waypoint_follower]: Arrived at 0'th waypoint, sleeping for 200 milliseconds[0m
+[component_container_isolated-3] [33m[WARN] [1797651573.646506865] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651574.147813144] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651574.646511576] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651575.069281312] [red_standard_robot1.waypoint_follower]: Task execution at waypoint 0 succeeded[0m
+[component_container_isolated-3] [0m[INFO] [1797651575.069328979] [red_standard_robot1.waypoint_follower]: Handled task execution on waypoint 0, moving to next.[0m
+[component_container_isolated-3] [0m[INFO] [1797651575.069333528] [red_standard_robot1.waypoint_follower]: Completed all 1 waypoints requested.[0m
+[component_container_isolated-3] [33m[WARN] [1797651575.146530753] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651575.646541173] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651576.146620552] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651576.650204603] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651577.646544041] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651578.646556886] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651579.146557411] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651579.646577488] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651580.146612488] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651580.525759673] [red_standard_robot1.waypoint_follower]: Received follow waypoint request with 1 waypoints.[0m
+[component_container_isolated-3] [0m[INFO] [1797651580.531190484] [red_standard_robot1.bt_navigator]: Begin navigating from current location (2.02, 0.46) to (2.00, 2.50)[0m
+[component_container_isolated-3] [0m[INFO] [1797651580.551562157] [red_standard_robot1.controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-3] [33m[WARN] [1797651580.646572334] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651580.951704586] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651581.302276999] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651581.646922589] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651581.653294175] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651582.001781719] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651582.351701653] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651582.646593577] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651582.751706028] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651583.101829201] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651583.146831378] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651583.451708510] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651583.646586913] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651583.803981648] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-3] [0m[INFO] [1797651583.852803103] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651584.146608111] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651584.202780051] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651584.551748945] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651584.646799038] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651584.901706665] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651585.146602245] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651585.253913846] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651585.603680366] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651585.646627089] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651586.003506586] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651586.146636198] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651586.351706647] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651586.646709921] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651586.704060571] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651587.051808770] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651587.407038406] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651587.646690474] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651587.804854420] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651588.147148091] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651588.151705701] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651588.501705493] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651588.646677091] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651588.851808435] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651588.991829340] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-3] [33m[WARN] [1797651589.146667989] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651589.201746368] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651589.551705744] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651589.646792176] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651589.902104206] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651590.146693392] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651590.251702479] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651590.651710631] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651591.001709551] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651591.351704354] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651591.701707789] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651592.051894849] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651592.451708861] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651592.646714185] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651592.801708494] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651593.152257427] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651593.503804282] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651593.852758494] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651594.146720875] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651594.252095922] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651594.601673734] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651594.646728573] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651594.951707844] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651595.301759398] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651595.646720355] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651595.653707885] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651596.053798424] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651596.401730095] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651596.646888634] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651596.751736048] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651597.101725328] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651597.149826441] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651597.502330595] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651597.646802512] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651597.851703698] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651598.146754882] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651598.202157460] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651598.551716287] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651598.646856922] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651598.901731511] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651599.148901639] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651599.302637245] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651599.654615819] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651600.001823959] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651600.351709535] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651600.701704934] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651601.051834264] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651601.451789477] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651601.801747540] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651602.154465253] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651602.505937955] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651602.646890467] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651602.851686528] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651603.146853153] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651603.201773937] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651603.601750374] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651603.647251569] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651603.951800534] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651604.146908188] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651604.301800506] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651604.646855274] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651604.653058550] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651605.002301193] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651605.146919653] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651605.402068451] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651605.647760903] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651605.751960651] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651606.101970482] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651606.155825447] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651606.452591579] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651606.648818285] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651606.801721362] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651607.152270586] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651607.551706895] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651607.646879078] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651607.904695822] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651608.146868765] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651608.251735733] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651608.601705679] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651608.952244697] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651609.351787525] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651609.646935522] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651609.701713721] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651610.052881919] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651610.146899196] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651610.402274237] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [33m[WARN] [1797651610.646884804] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651610.751709107] [red_standard_robot1.controller_server]: Passing new path to controller.[0m
+[component_container_isolated-3] [0m[INFO] [1797651610.952933619] [red_standard_robot1.controller_server]: Reached the goal![0m
+[component_container_isolated-3] [0m[INFO] [1797651610.991382418] [red_standard_robot1.bt_navigator]: Goal succeeded[0m
+[component_container_isolated-3] [33m[WARN] [1797651611.646918817] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [0m[INFO] [1797651611.678836221] [red_standard_robot1.waypoint_follower]: Succeeded processing waypoint 0, processing waypoint task execution[0m
+[component_container_isolated-3] [0m[INFO] [1797651611.678875984] [red_standard_robot1.waypoint_follower]: Arrived at 0'th waypoint, sleeping for 200 milliseconds[0m
+[component_container_isolated-3] [0m[INFO] [1797651613.510411571] [red_standard_robot1.waypoint_follower]: Task execution at waypoint 0 succeeded[0m
+[component_container_isolated-3] [0m[INFO] [1797651613.510467332] [red_standard_robot1.waypoint_follower]: Handled task execution on waypoint 0, moving to next.[0m
+[component_container_isolated-3] [0m[INFO] [1797651613.510479686] [red_standard_robot1.waypoint_follower]: Completed all 1 waypoints requested.[0m
+[component_container_isolated-3] [33m[WARN] [1797651615.147727967] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651616.646968834] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651617.646989984] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651618.647052864] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651619.146992630] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651620.146998935] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651621.147026787] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651621.647048340] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651622.147325188] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651622.647516932] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651623.647035388] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651624.647104574] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651626.147059502] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651626.647089274] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651627.147303780] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651628.648758535] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651629.648800219] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651630.147335102] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651630.647485922] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651631.147093478] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651632.647602027] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651633.152246496] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651634.147149460] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651634.647198822] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651637.647324866] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651639.147197122] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651640.147175440] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651640.647225764] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651641.147219939] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651641.647252647] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651642.149218110] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651643.647242147] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651645.147266858] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651647.147441677] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651648.147303411] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651651.647357032] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651652.147348888] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651653.147348074] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651653.647378672] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651654.647373872] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651655.648476761] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651656.147407360] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651656.648831050] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651660.147439808] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651661.148748583] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651662.148460006] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651662.647525039] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651664.147472273] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651664.647464917] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651665.647499637] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651666.147498168] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651666.647851386] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651667.147714223] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651668.147526957] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651668.647502209] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651669.150775524] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651669.648585167] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651670.148491601] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651670.647537952] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651671.648365531] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651672.149764399] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651672.647571068] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651673.647569969] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651674.647750180] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651676.647597571] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651677.148228565] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651679.147654861] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651679.648219898] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651680.147611378] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651681.647647715] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651682.147646988] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651682.648236556] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651683.147649581] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651683.647672632] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651684.148043135] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651684.647649403] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651685.147813611] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651686.147684339] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651686.647730311] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651688.647770226] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651690.147845861] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651690.647748953] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651691.153754982] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651691.647797141] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651693.147785366] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651693.647808144] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651694.154021930] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651695.647762880] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651696.147791640] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651697.147764728] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651697.647901197] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651699.147874311] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651700.147806588] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651700.647770210] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651701.647856098] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651702.147879780] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651702.648786949] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651703.147867900] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651705.147868756] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651705.647877795] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651706.147886886] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651707.147897359] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651707.647843098] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651708.147889921] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651709.147908648] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651709.648672023] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651710.148811600] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651711.148686378] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651711.647935902] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651713.147950022] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651714.149765170] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651714.651322149] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651715.147972059] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651715.647962177] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651717.149046095] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651717.647982583] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651718.648013722] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651720.649760002] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651721.648056174] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651722.148059712] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651723.148036218] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651723.648041152] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651724.148067068] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651725.148054955] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651726.148091842] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651731.148107290] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651731.648152556] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651732.150775346] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651732.648124589] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651733.148205921] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651733.648178395] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651734.648177954] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651735.148145497] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651737.148185289] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651737.650772013] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651738.148169810] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651739.648248120] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651740.148190550] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651741.148202817] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651741.648212987] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651742.653403814] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651744.648201325] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651746.148243316] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651747.149768895] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651750.648316488] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651751.148757535] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651753.148318149] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651753.648322467] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651754.148319555] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651755.148944068] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651755.648345999] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651756.148355103] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651756.648364925] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651757.148348985] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651758.148373010] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651759.648374724] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651760.648508359] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651762.148420083] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651762.648420982] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651763.648405669] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651764.148465375] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651766.148395549] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651766.648455127] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651768.148458021] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651769.648413193] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651770.148496042] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651772.148492756] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651772.648479686] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651774.148508401] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651774.648517109] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651775.148522011] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651776.648555401] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651778.149080244] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651779.150760196] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651780.151824680] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651780.648573398] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651781.148584694] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651784.148604683] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651784.650066134] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651785.148602597] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651786.148609422] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651786.648627839] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651787.648826095] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651788.648645769] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651789.152915937] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651789.652484679] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651790.150750874] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651791.650959638] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651792.148678224] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651792.648951879] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651793.148697269] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m
+[component_container_isolated-3] [33m[WARN] [1797651794.150475477] [red_standard_robot1.small_gicp_relocalization]: No accumulated points to process.[0m

@@ -1,0 +1,2 @@
+index,target_x,target_y,target_yaw,actual_x,actual_y,actual_yaw,err_xy,err_yaw,elapsed,result,action_status,missed
+1,0.5,0.5,0.0,0.6789708204638067,0.6076761718671093,0.587017820923552,0.2088652976572303,0.587017820923552,24.98,失败（最终位置/朝向超出容差）,4,[]

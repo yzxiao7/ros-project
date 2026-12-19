@@ -1,0 +1,1 @@
+/red_standard_robot1/navigate_to_pose [nav2_msgs/action/NavigateToPose]

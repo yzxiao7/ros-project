@@ -1,0 +1,12 @@
+[INFO] [1797602448.944567594] [waypoint_runner]: 等待 FollowWaypoints ...
+[INFO] [1797602451.199481194] [waypoint_runner]: 服务就绪，开始路点导航
+[INFO] [1797602451.199925860] [waypoint_runner]: 第 1/4 个路点：x=0.500, y=0.500, yaw=0.000
+[INFO] [1797602451.202268416] [waypoint_runner]: 目标已接收，开始移动
+[WARN] [1797602454.588831032] [waypoint_runner]: 获取 map -> base_link 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1797602454.589053869] [waypoint_runner]: 无法获取最终位姿，无法计算误差
+[INFO] [1797602454.589387163] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797602454.589570508] [waypoint_runner]: 整条路线：中途停止，不再发送后续路点
+[INFO] [1797602454.590035948] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[WARN] [1797602455.609175436] [waypoint_runner]: 获取 map -> base_link 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797602457.630173621] [waypoint_runner]: 获取 map -> base_link 失败："map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797602457.630412868] [waypoint_runner]: 无法确认是否停止

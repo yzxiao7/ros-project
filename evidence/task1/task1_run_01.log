@@ -1,0 +1,70 @@
+[INFO] [1797657529.284815557] [task1_nav]: 等待 Action 和 TF...
+[WARN] [1797657530.287767324] [task1_nav]: 获取 map->chassis 失败: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797657530.288646270] [task1_nav]: 获取 map->chassis 失败: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797657530.289168486] [task1_nav]: 获取 map->chassis 失败: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797657530.289424829] [task1_nav]: 获取 map->chassis 失败: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1797657530.292462373] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.292932422] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.293246614] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.293552131] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.293906035] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.294260984] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.294598188] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.295113872] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.295432788] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.295740076] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.296090363] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.296395879] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.296677972] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.297218151] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.298158404] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.298513353] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.298846682] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.299234503] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.299568146] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.299884686] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.300192681] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.300490251] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.302289921] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.303569000] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.305890325] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[WARN] [1797657530.326455800] [task1_nav]: 获取 map->chassis 失败: Could not find a connection between 'map' and 'chassis' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1797657530.335148514] [task1_nav]: 实测起点: None
+[INFO] [1797657530.338024710] [task1_nav]: 发送单点目标: (0.5, 0.5, 0.0)
+[INFO] [1797657540.652892654] [task1_nav]: Action 返回 status=4
+[WARN] [1797657562.672562021] [task1_nav]: 观察期已到，尚未连续稳定满规定时间，继续观察至硬超时
+[ERROR] [1797657590.372941962] [task1_nav]: 超过硬超时（60.0s）
+[ERROR] [1797657590.373175189] [task1_nav]: 超时：尝试取消目标
+[INFO] [1797657590.374114490] [task1_nav]: 记录已保存到 src/hw-tmp/evidence/task1/task1_01.csv
+[INFO] [1797657590.376361734] [task1_nav]: 取消请求结果：action_msgs.srv.CancelGoal_Response(return_code=3, goals_canceling=[])
+[INFO] [1797657590.376599587] [task1_nav]: 中途停止，不再重试/发送
+[INFO] [1797657590.472836015] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657590.572499783] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657590.672583236] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657590.772527151] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657590.873624115] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657590.972526132] [task1_nav]: 停止诊断 moved=0.008, yaw=0.308, cmd_quiet=False, really=False
+[INFO] [1797657591.073393839] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.172709498] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.272616052] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.372587322] [task1_nav]: 停止诊断 moved=0.002, yaw=0.155, cmd_quiet=False, really=False
+[INFO] [1797657591.472599929] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.573433617] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.672578697] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.772631307] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.872569767] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657591.972655378] [task1_nav]: 停止诊断 moved=0.012, yaw=0.155, cmd_quiet=False, really=False
+[INFO] [1797657592.072503107] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.173144966] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.272623232] [task1_nav]: 停止诊断 moved=0.004, yaw=0.155, cmd_quiet=False, really=False
+[INFO] [1797657592.372682863] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.472625390] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.573074872] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.673229858] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.774273153] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.872761018] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657592.972591293] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657593.072660410] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657593.174957780] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657593.274499616] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False
+[INFO] [1797657593.373939340] [task1_nav]: 停止诊断 moved=0.000, yaw=0.000, cmd_quiet=False, really=False

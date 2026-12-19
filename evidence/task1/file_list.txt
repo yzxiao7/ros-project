@@ -1,0 +1,13 @@
+action_check.txt	72
+cmdvel_manual_01.txt	0
+file_list.txt	0
+final_tf_manual_01.txt	1462
+initial_tf_1.txt	1758
+initial_tf.txt	706
+manual_01_goal_succeeded.png	963106
+manual_send_01.log	446
+manual_send_01.png	1047941
+stability_tf_manual_01_late.txt	118
+task1_01.csv	768
+task1_run_01.log	10129
+tf_chain_check.txt	7712

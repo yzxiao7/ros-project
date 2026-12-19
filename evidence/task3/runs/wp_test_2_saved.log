@@ -1,0 +1,10 @@
+[INFO] [1797603346.272928423] [waypoint_runner]: 等待 FollowWaypoints ...
+[INFO] [1797603347.025096853] [waypoint_runner]: 服务就绪，开始路点导航
+[INFO] [1797603347.025461008] [waypoint_runner]: 第 1/4 个路点：x=0.500, y=0.500, yaw=0.000
+[INFO] [1797603347.945405646] [waypoint_runner]: 目标已接收，开始移动
+[INFO] [1797603359.955211092] [waypoint_runner]: 实际位姿 x=0.368, y=0.466, yaw=2.400
+[INFO] [1797603359.955447861] [waypoint_runner]: 位置误差=0.136 m，朝向误差=2.400 rad
+[INFO] [1797603359.956451554] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797603359.956633768] [waypoint_runner]: 整条路线：中途停止，不再发送后续路点
+[INFO] [1797603359.957276507] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797603360.958984462] [waypoint_runner]: 1 秒内位移：0.000 m（用于确认停止）

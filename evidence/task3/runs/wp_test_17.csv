@@ -1,0 +1,2 @@
+index,target_x,target_y,target_yaw,actual_x,actual_y,actual_yaw,err_xy,err_yaw,elapsed,result,action_status,missed
+1,0.5,0.5,0.0,0.4047727702650289,0.4517905690170048,-2.6071471110447346,0.10673506695880759,2.6071471110447346,33.18,失败（未能确认最终稳定）,4,[]

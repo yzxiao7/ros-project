@@ -1,0 +1,15 @@
+[INFO] [1797608651.628227575] [waypoint_runner]: 等待 FollowWaypoints ...
+[INFO] [1797608652.379952617] [waypoint_runner]: 服务就绪，开始路点导航
+[INFO] [1797608652.380382155] [waypoint_runner]: 第 1/4 个路点：x=0.500, y=0.500, yaw=0.000
+[INFO] [1797608652.384341538] [waypoint_runner]: 目标已接收，开始移动
+[INFO] [1797608665.714474416] [waypoint_runner]: FollowWaypoints 返回：status=4, missed=[]；开始确认最终稳定状态
+[WARN] [1797608677.810125851] [waypoint_runner]: 稳定确认达到上限（12.0s），按当前位姿记录，不记成功
+[INFO] [1797608677.810354583] [waypoint_runner]: 最终位姿 x=0.507, y=0.494, yaw=1.355
+[INFO] [1797608677.810525076] [waypoint_runner]: 位置误差=0.009 m，朝向误差=1.355 rad
+[INFO] [1797608677.811101049] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[ERROR] [1797608677.811274937] [waypoint_runner]: 最终判定失败：尝试取消当前目标，不再继续
+[INFO] [1797608677.812167524] [waypoint_runner]: 取消请求结果：action_msgs.srv.CancelGoal_Response(return_code=3, goals_canceling=[])
+[INFO] [1797608677.812695562] [waypoint_runner]: 整条路线：中途停止，不再发送后续路点
+[INFO] [1797608677.813231417] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797608677.911219249] [waypoint_runner]: 停止确认通过：位置变化=0.000 m，朝向变化=0.000 rad，速度指令稳定
+[INFO] [1797608677.912338080] [waypoint_runner]: 记录已保存到 waypoint_log.csv

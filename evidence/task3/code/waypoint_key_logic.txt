@@ -1,0 +1,184 @@
+   180	    def goal_response(self, future):
+   181	        self.goal_handle = future.result()
+   182	        if not self.goal_handle.accepted:
+   183	            self.get_logger().error(f"第 {self.current_idx + 1} 个路点目标被拒绝")
+   184	            self.rows.append(self.build_row("失败（目标被拒绝）"))
+   185	            self.write_csv()
+   186	            self.begin_route_finish(False)
+   187	            return
+   188	
+   189	        self.get_logger().info("目标已接收，开始移动")
+   190	        result_future = self.goal_handle.get_result_async()
+   191	        result_future.add_done_callback(self.point_result)
+   192	
+   193	    def monitor(self):
+   194	        if self.state in ("IDLE", "DONE") or self.point_start is None:
+   195	            return
+   196	
+   197	        now = time.monotonic()
+   198	        total_elapsed = now - self.point_start
+   199	
+   200	        # 从发送开始的硬超时（包括最后的稳定确认）
+   201	        if total_elapsed > self.timeout_limit and not self.cancel_sent and self.state != "STOPPING":
+   202	            self.get_logger().error(
+   203	                f"第 {self.current_idx + 1} 个路点超过硬超时（{total_elapsed:.1f}s）"
+   204	            )
+   205	            self.request_cancel("超时")
+   206	            return
+   207	
+   208	        if self.state == "SETTLING":
+   209	            self.check_settling(now)
+   210	        elif self.state == "STOPPING":
+   211	            self.check_route_stopped(now)
+   212	
+   213	    def point_result(self, future):
+   214	        if self.cancel_sent:
+   215	            return  # 取消流程会统一记录
+   216	
+   217	        result_wrapper = future.result()
+   218	        action_result = result_wrapper.result
+   219	        self.final_action_status = result_wrapper.status
+   220	        self.final_missed = list(action_result.missed_waypoints)
+   328	        long_enough = (
+   329	            self.stable_since is not None
+   330	            and now - self.stable_since >= self.settle_required
+   331	        )
+   332	
+   333	        if long_enough:
+   334	            self.final_pose = pose
+   335	            self.finish_verdict()
+   336	        elif now >= self.settle_deadline:
+   337	            # settle_max 只是观察提示，不是作业规定的失败线
+   338	            # 仍然要求连续稳定满 settle_time
+   339	            # 真正的失败由 point_timeout=60 控制
+   340	            self.get_logger().warn(
+   341	                f"观察期已到（{self.settle_max:.1f}s），"
+   342	                "尚未连续稳定满规定时间，继续观察至作业硬超时"
+   343	            )
+   346	    def finish_verdict(self, settle_failed=False):
+   347	        if self.verdict_recorded:
+   348	            return
+   349	        self.verdict_recorded = True
+   350	
+   351	        x, y, target_yaw = self.pts_raw[self.current_idx]
+   352	        pose = self.final_pose
+   353	        err_xy = math.hypot(pose["x"] - x, pose["y"] - y)
+   354	        err_yaw = abs(self.normalize_angle(pose["yaw"] - target_yaw))
+   355	
+   356	        self.get_logger().info(
+   357	            f"最终位姿 x={pose['x']:.3f}, y={pose['y']:.3f}, yaw={pose['yaw']:.3f}"
+   358	        )
+   359	        self.get_logger().info(
+   360	            f"位置误差={err_xy:.3f} m，朝向误差={err_yaw:.3f} rad"
+   361	        )
+   362	
+   363	        within = err_xy <= self.tol_xy and err_yaw <= self.tol_yaw
+   364	        action_ok = (
+   365	            len(self.final_missed) == 0
+   366	            and self.final_action_status == GoalStatus.STATUS_SUCCEEDED
+   367	        )
+   368	        ok = within and action_ok and not settle_failed
+   369	
+   370	        if ok:
+   371	            result_text = "成功"
+   372	        elif settle_failed:
+   373	            result_text = "失败（未能确认最终稳定）"
+   374	        elif not action_ok:
+   375	            result_text = "失败（动作状态异常/存在 missed）"
+   376	        else:
+   377	            result_text = "失败（最终位置/朝向超出容差）"
+   378	
+   379	        self.rows.append({
+   380	            "index": self.current_idx + 1,
+   381	            "target_x": x,
+   382	            "target_y": y,
+   383	            "target_yaw": target_yaw,
+   384	            "actual_x": pose["x"],
+   385	            "actual_y": pose["y"],
+   386	            "actual_yaw": pose["yaw"],
+   387	            "err_xy": err_xy,
+   388	            "err_yaw": err_yaw,
+   389	            "elapsed": f"{time.monotonic() - self.point_start:.2f}",
+   390	            "result": result_text,
+   391	            "action_status": str(self.final_action_status),
+   392	            "missed": str(self.final_missed),
+   393	        })
+   394	        self.write_csv()
+   395	
+   396	        if not ok:
+   397	            # 这里不再发送后面的点；如果 Action 还活着，则尝试取消
+   398	            if self.goal_handle is not None and not self.cancel_sent:
+   399	                self.request_cancel("最终判定失败")
+   400	            else:
+   401	                self.begin_route_finish(False)
+   402	        elif self.current_idx + 1 < len(self.pts_raw):
+   403	            self.send_point(self.current_idx + 1)
+   404	        else:
+   405	            self.begin_route_finish(True)
+   431	    def request_cancel(self, reason):
+   432	        if self.cancel_sent:
+   433	            return
+   434	        self.cancel_sent = True
+   435	        self.get_logger().error(f"{reason}：尝试取消当前目标，不再继续")
+   436	
+   437	        if not self.verdict_recorded:
+   438	            self.verdict_recorded = True
+   439	            self.rows.append(self.build_row(f"{reason}/取消"))
+   440	            self.write_csv()
+   441	
+   442	        if self.goal_handle is not None:
+   443	            cancel_future = self.goal_handle.cancel_goal_async()
+   444	            cancel_future.add_done_callback(self.cancel_done)
+   445	        else:
+   446	            self.begin_route_finish(False)
+   447	
+   448	    def cancel_done(self, future):
+   449	        cancel_result = future.result()
+   450	        self.get_logger().info(f"取消请求结果：{cancel_result}")
+   451	        self.begin_route_finish(False)
+   452	
+   453	    def begin_route_finish(self, ok):
+   454	        self.route_ok = ok
+   455	        self.state = "STOPPING"
+   456	        self.stop_start = time.monotonic()
+   457	        self.last_stop_pose = self.get_robot_pose()
+   458	        self.get_logger().info(
+   459	            f"整条路线：{'全部完成' if ok else '中途停止，不再发送后续路点'}"
+   460	        )
+   461	        self.write_csv()
+   462	    def check_route_stopped(self, now):
+   463	        pose = self.get_robot_pose()
+   464	        if pose is None or self.last_stop_pose is None:
+   465	            return
+   466	
+   467	        moved = math.hypot(
+   468	            pose["x"] - self.last_stop_pose["x"],
+   469	            pose["y"] - self.last_stop_pose["y"],
+   470	        )
+   471	        yaw_change = abs(
+   472	            self.normalize_angle(pose["yaw"] - self.last_stop_pose["yaw"])
+   473	        )
+   474	        cmd_quiet = self.cmd_is_quiet()
+   475	
+   476	        # 同时看 cmd_vel、位置、朝向，不能只看“1 秒位移”
+   477	        really_stopped = moved < self.stable_dxy and yaw_change < self.stable_dyaw and cmd_quiet
+   478	        timeout = now - self.stop_start > self.stop_check_limit
+   479	        self.get_logger().info(f"停止诊断: moved={moved:.3f}, yaw={yaw_change:.3f}, cmd_quiet={cmd_quiet}, waited={(now-self.stop_start):.1f}s, really={really_stopped}")
+   480	
+   481	        if really_stopped or timeout:
+   482	            if timeout and not really_stopped:
+   483	                self.get_logger().warn(
+   484	                    "停止确认达到上限，仍未满足全部停止条件；"
+   485	                    "请确认 Nav2/仿真已关闭，本次不得记为成功"
+   486	                )
+   487	            else:
+   488	                self.get_logger().info(
+   489	                    f"停止确认通过：位置变化={moved:.3f} m，"
+   490	                    f"朝向变化={yaw_change:.3f} rad，速度指令稳定"
+   491	                )
+   492	
+   493	            self.state = "DONE"
+   494	            self.write_csv()
+   495	            rclpy.shutdown()
+   496	
+   497	        self.last_stop_pose = pose

@@ -1,0 +1,718 @@
+[INFO] [1797610417.813230178] [waypoint_runner]: 等待 FollowWaypoints ...
+[INFO] [1797610418.815920023] [waypoint_runner]: 服务就绪，开始路点导航
+[INFO] [1797610418.816320285] [waypoint_runner]: 第 1/4 个路点：x=0.500, y=0.500, yaw=0.000
+[INFO] [1797610418.818988821] [waypoint_runner]: 目标已接收，开始移动
+[INFO] [1797610431.580853547] [waypoint_runner]: FollowWaypoints 返回：status=4, missed=[]；开始确认最终稳定状态
+[INFO] [1797610431.581523340] [waypoint_runner]: Action返回时位姿 x=0.450, y=0.501, yaw=-2.807
+[INFO] [1797610431.583184054] [waypoint_runner]: Action返回时误差 err_xy=0.050, err_yaw=2.807
+[INFO] [1797610431.602184387] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610431.702159381] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610431.802150394] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610431.902383625] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.002473034] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.102584874] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.202289686] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.303354554] [waypoint_runner]: settle_monitor | state=SETTLING, now=34170.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.402229940] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.502233414] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=0.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.603800031] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.703030326] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.802072738] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610432.902276197] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.002868812] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.102442492] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.202339969] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.302236140] [waypoint_runner]: settle_monitor | state=SETTLING, now=34171.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.402397096] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.503141079] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=1.92, dxy=0.0523, dyaw=0.6151, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.602161722] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.702703939] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.802638636] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610433.902155886] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.002379945] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.103116299] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.202293504] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.62, dxy=0.0044, dyaw=0.1543, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.302181318] [waypoint_runner]: settle_monitor | state=SETTLING, now=34172.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.402288172] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.502157630] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=2.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.602443585] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.702722831] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.802431523] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610434.902385915] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.002187716] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.103743076] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.203543980] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.302683250] [waypoint_runner]: settle_monitor | state=SETTLING, now=34173.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.402140702] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.502163256] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=3.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.602174453] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.703760676] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.12, dxy=0.0011, dyaw=0.4628, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.802595464] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610435.903053491] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.002824872] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.102797970] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.202415992] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.304238587] [waypoint_runner]: settle_monitor | state=SETTLING, now=34174.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.402218370] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.502412227] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=4.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.603083565] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.702432334] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.802176006] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610436.902220223] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.004696454] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.102408402] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.202739413] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.302168330] [waypoint_runner]: settle_monitor | state=SETTLING, now=34175.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.402138332] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.502713718] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=5.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.602183699] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.702152571] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.802521081] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610437.905576042] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.002383560] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.103460931] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.203342627] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.302424005] [waypoint_runner]: settle_monitor | state=SETTLING, now=34176.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.402115379] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.502145977] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=6.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.602427113] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.702282378] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.802560924] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.22, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610438.902387910] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.002387109] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.42, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.102668355] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.52, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.202206226] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.62, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.304962808] [waypoint_runner]: settle_monitor | state=SETTLING, now=34177.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.72, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.402317891] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.82, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.502101787] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=7.92, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.602525457] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.02, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.704061964] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.12, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.802317895] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.22, dxy=0.0185, dyaw=1.2335, quiet=False, stable=False, stable_since=None
+[INFO] [1797610439.903778821] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.32, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610440.002163186] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.42, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610440.102313192] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.52, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34178.657474921
+[INFO] [1797610440.202194664] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.62, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34178.657474921
+[INFO] [1797610440.302385027] [waypoint_runner]: settle_monitor | state=SETTLING, now=34178.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.72, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34178.657474921
+[INFO] [1797610440.405032232] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.82, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34178.657474921
+[INFO] [1797610440.502180970] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=8.92, dxy=0.0007, dyaw=0.1546, quiet=True, stable=False, stable_since=34178.657474921
+[INFO] [1797610440.602485546] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.02, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610440.704554046] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.12, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610440.803147094] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.22, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610440.902530298] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.32, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610441.002285838] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.42, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610441.102560468] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.52, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610441.202710297] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.62, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610441.303589558] [waypoint_runner]: settle_monitor | state=SETTLING, now=34179.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.72, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34179.257646141
+[INFO] [1797610441.402410006] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.82, dxy=0.0223, dyaw=0.3103, quiet=True, stable=False, stable_since=34179.257646141
+[INFO] [1797610441.502245264] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=9.92, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610441.602330962] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.02, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610441.704629897] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.12, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610441.805010043] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.22, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610441.903811009] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.32, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.002449434] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.42, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.102688400] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.52, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.202772634] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.62, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.304261287] [waypoint_runner]: settle_monitor | state=SETTLING, now=34180.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.72, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.402515476] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.82, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.503624947] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=10.92, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.602349526] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.26, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.02, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.702726240] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.36, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.12, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.804932417] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.46, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.22, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610442.903894005] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.56, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.32, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.002907286] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.66, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.42, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.102627724] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.76, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.52, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.202166332] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.86, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.62, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.303087010] [waypoint_runner]: settle_monitor | state=SETTLING, now=34181.96, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.72, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.402527650] [waypoint_runner]: settle_monitor | state=SETTLING, now=34182.06, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.82, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.503973003] [waypoint_runner]: settle_monitor | state=SETTLING, now=34182.16, settle_start=34170.24, deadline=34182.24, elapsed_settle=11.92, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34180.157482944
+[INFO] [1797610443.504294578] [waypoint_runner]: 最终位姿 x=0.500, y=0.487, yaw=0.123
+[INFO] [1797610443.504516493] [waypoint_runner]: 位置误差=0.013 m，朝向误差=0.123 rad
+[INFO] [1797610443.505279774] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797610443.505634755] [waypoint_runner]: 第 2/4 个路点：x=2.000, y=0.500, yaw=0.000
+[INFO] [1797610443.507652668] [waypoint_runner]: 目标已接收，开始移动
+[INFO] [1797610457.096306466] [waypoint_runner]: FollowWaypoints 返回：status=4, missed=[]；开始确认最终稳定状态
+[INFO] [1797610457.096662377] [waypoint_runner]: Action返回时位姿 x=2.095, y=0.499, yaw=-1.646
+[INFO] [1797610457.096809887] [waypoint_runner]: Action返回时误差 err_xy=0.095, err_yaw=1.646
+[INFO] [1797610457.102123595] [waypoint_runner]: settle_monitor | state=SETTLING, now=34195.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.00, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.202379284] [waypoint_runner]: settle_monitor | state=SETTLING, now=34195.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.11, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.303000866] [waypoint_runner]: settle_monitor | state=SETTLING, now=34195.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.21, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.402700736] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.502851790] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.41, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.602179667] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.50, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.702229715] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.60, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.802218550] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.70, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610457.902963312] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.81, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.002199162] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=0.90, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.102202022] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.00, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.202751008] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.11, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.302175591] [waypoint_runner]: settle_monitor | state=SETTLING, now=34196.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.20, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.402365045] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.502555303] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.41, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.602216797] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.51, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.702621269] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.61, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.802124987] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.70, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610458.904839213] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.81, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.002170956] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=1.90, dxy=0.0447, dyaw=0.9244, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.102348535] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.01, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.202204288] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.10, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.302397686] [waypoint_runner]: settle_monitor | state=SETTLING, now=34197.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.21, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.403926052] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.502124953] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.40, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.602347421] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.51, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.702220543] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.60, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.802124694] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.70, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610459.902410166] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.81, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.002429316] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=2.91, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.102284778] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.00, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.202245208] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.11, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.302848921] [waypoint_runner]: settle_monitor | state=SETTLING, now=34198.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.21, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.402750084] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.502500137] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.41, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.602167625] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.50, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.702153524] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.60, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.804841165] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.71, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610460.902168225] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.80, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.002158625] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=3.90, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.102141979] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.00, dxy=0.0160, dyaw=0.6185, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.202172091] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.10, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.302164308] [waypoint_runner]: settle_monitor | state=SETTLING, now=34199.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.20, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.402169797] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.30, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.502198655] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.40, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.604829172] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.51, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.704007543] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.61, dxy=0.0068, dyaw=0.1547, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.802168500] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.70, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610461.902415472] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.81, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.002313283] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=4.91, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.104440156] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.01, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.203077035] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.11, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.302789716] [waypoint_runner]: settle_monitor | state=SETTLING, now=34200.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.21, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.402353585] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.502808428] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.41, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.602469203] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.51, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.702122672] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.60, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.802827167] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.71, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610462.902205021] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.80, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.002183394] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=5.90, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.102360931] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.01, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.202150930] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.10, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.302156380] [waypoint_runner]: settle_monitor | state=SETTLING, now=34201.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.20, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.402171061] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.30, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.502180341] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.40, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.602404103] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.51, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.702295964] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.61, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.802373347] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.71, dxy=0.0049, dyaw=0.6156, quiet=False, stable=False, stable_since=None
+[INFO] [1797610463.902189803] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.80, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.002331356] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=6.91, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.102926678] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.01, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.202152135] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.10, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.302985299] [waypoint_runner]: settle_monitor | state=SETTLING, now=34202.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.21, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.402843389] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.31, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.502185663] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.40, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.602096392] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.50, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.702296496] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.61, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.802385741] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.71, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610464.904984815] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.81, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610465.002372746] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=7.91, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610465.102099077] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.00, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610465.202177506] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.10, dxy=0.0000, dyaw=0.0000, quiet=False, stable=False, stable_since=None
+[INFO] [1797610465.303259042] [waypoint_runner]: settle_monitor | state=SETTLING, now=34203.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.20, dxy=0.0089, dyaw=0.3081, quiet=True, stable=False, stable_since=None
+[INFO] [1797610465.402149503] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.30, dxy=0.0046, dyaw=0.1541, quiet=True, stable=False, stable_since=None
+[INFO] [1797610465.502163417] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.40, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610465.602943397] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.51, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.157481095
+[INFO] [1797610465.702392740] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.61, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.157481095
+[INFO] [1797610465.802357142] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.71, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.157481095
+[INFO] [1797610465.904414749] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.81, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.157481095
+[INFO] [1797610466.002796788] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=8.91, dxy=0.0056, dyaw=0.1543, quiet=True, stable=False, stable_since=34204.157481095
+[INFO] [1797610466.102425914] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.01, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610466.202141469] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.10, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.75761019
+[INFO] [1797610466.302155968] [waypoint_runner]: settle_monitor | state=SETTLING, now=34204.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.20, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.75761019
+[INFO] [1797610466.402108081] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.30, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34204.75761019
+[INFO] [1797610466.504930268] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.41, dxy=0.0104, dyaw=0.1548, quiet=True, stable=False, stable_since=34204.75761019
+[INFO] [1797610466.602125791] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.50, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=None
+[INFO] [1797610466.702159290] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.60, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610466.802507096] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.71, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610466.902208106] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.80, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.002212292] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=9.91, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.102687431] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.01, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.202149414] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.10, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.303094194] [waypoint_runner]: settle_monitor | state=SETTLING, now=34205.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.21, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.403092452] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.31, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.502371806] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.41, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.602193671] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.51, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.702165073] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.36, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.60, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.802155667] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.46, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.70, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610467.903003554] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.56, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.81, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.002449257] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.66, settle_start=34195.75, deadline=34207.75, elapsed_settle=10.91, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.102405264] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.76, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.01, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.202945920] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.86, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.11, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.302235197] [waypoint_runner]: settle_monitor | state=SETTLING, now=34206.96, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.20, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.402402938] [waypoint_runner]: settle_monitor | state=SETTLING, now=34207.06, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.31, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.502240750] [waypoint_runner]: settle_monitor | state=SETTLING, now=34207.16, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.41, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.602194609] [waypoint_runner]: settle_monitor | state=SETTLING, now=34207.26, settle_start=34195.75, deadline=34207.75, elapsed_settle=11.51, dxy=0.0000, dyaw=0.0000, quiet=True, stable=True, stable_since=34205.257434479
+[INFO] [1797610468.602421835] [waypoint_runner]: 最终位姿 x=2.108, y=0.519, yaw=1.438
+[INFO] [1797610468.602602336] [waypoint_runner]: 位置误差=0.110 m，朝向误差=1.438 rad
+[INFO] [1797610468.603107660] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797610468.603360510] [waypoint_runner]: 第 3/4 个路点：x=2.000, y=2.500, yaw=1.570
+[INFO] [1797610468.604963413] [waypoint_runner]: 目标已接收，开始移动
+[ERROR] [1797610498.703995456] [waypoint_runner]: 第 3 个路点超过硬超时（30.1s）
+[ERROR] [1797610498.704218231] [waypoint_runner]: 超时：尝试取消当前目标，不再继续
+[INFO] [1797610498.704953527] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[INFO] [1797610498.717686734] [waypoint_runner]: 取消请求结果：action_msgs.srv.CancelGoal_Response(return_code=0, goals_canceling=[action_msgs.msg.GoalInfo(goal_id=unique_identifier_msgs.msg.UUID(uuid=array([ 17,  33,  18,  16,  21, 116,  73, 167, 167, 246, 210,  79, 235,
+        56, 249, 196], dtype=uint8)), stamp=builtin_interfaces.msg.Time(sec=7, nanosec=393000000))])
+[INFO] [1797610498.720874572] [waypoint_runner]: 整条路线：中途停止，不再发送后续路点
+[INFO] [1797610498.722082372] [waypoint_runner]: 记录已保存到 waypoint_log.csv
+[ERROR] [1797610498.802648534] [waypoint_runner]: 第 3 个路点超过硬超时（30.2s）
+[ERROR] [1797610498.903997602] [waypoint_runner]: 第 3 个路点超过硬超时（30.3s）
+[ERROR] [1797610499.002131641] [waypoint_runner]: 第 3 个路点超过硬超时（30.4s）
+[ERROR] [1797610499.102064477] [waypoint_runner]: 第 3 个路点超过硬超时（30.5s）
+[ERROR] [1797610499.203897333] [waypoint_runner]: 第 3 个路点超过硬超时（30.6s）
+[ERROR] [1797610499.302090842] [waypoint_runner]: 第 3 个路点超过硬超时（30.7s）
+[ERROR] [1797610499.402230103] [waypoint_runner]: 第 3 个路点超过硬超时（30.8s）
+[ERROR] [1797610499.502152233] [waypoint_runner]: 第 3 个路点超过硬超时（30.9s）
+[ERROR] [1797610499.603110367] [waypoint_runner]: 第 3 个路点超过硬超时（31.0s）
+[ERROR] [1797610499.702392795] [waypoint_runner]: 第 3 个路点超过硬超时（31.1s）
+[ERROR] [1797610499.802391257] [waypoint_runner]: 第 3 个路点超过硬超时（31.2s）
+[ERROR] [1797610499.902572487] [waypoint_runner]: 第 3 个路点超过硬超时（31.3s）
+[ERROR] [1797610500.002431851] [waypoint_runner]: 第 3 个路点超过硬超时（31.4s）
+[ERROR] [1797610500.102708157] [waypoint_runner]: 第 3 个路点超过硬超时（31.5s）
+[ERROR] [1797610500.202077824] [waypoint_runner]: 第 3 个路点超过硬超时（31.6s）
+[ERROR] [1797610500.302548437] [waypoint_runner]: 第 3 个路点超过硬超时（31.7s）
+[ERROR] [1797610500.402946034] [waypoint_runner]: 第 3 个路点超过硬超时（31.8s）
+[ERROR] [1797610500.502867725] [waypoint_runner]: 第 3 个路点超过硬超时（31.9s）
+[ERROR] [1797610500.602054939] [waypoint_runner]: 第 3 个路点超过硬超时（32.0s）
+[ERROR] [1797610500.702086992] [waypoint_runner]: 第 3 个路点超过硬超时（32.1s）
+[ERROR] [1797610500.802222480] [waypoint_runner]: 第 3 个路点超过硬超时（32.2s）
+[ERROR] [1797610500.902108270] [waypoint_runner]: 第 3 个路点超过硬超时（32.3s）
+[ERROR] [1797610501.002095590] [waypoint_runner]: 第 3 个路点超过硬超时（32.4s）
+[ERROR] [1797610501.102801339] [waypoint_runner]: 第 3 个路点超过硬超时（32.5s）
+[ERROR] [1797610501.202585332] [waypoint_runner]: 第 3 个路点超过硬超时（32.6s）
+[ERROR] [1797610501.303858218] [waypoint_runner]: 第 3 个路点超过硬超时（32.7s）
+[ERROR] [1797610501.402347925] [waypoint_runner]: 第 3 个路点超过硬超时（32.8s）
+[ERROR] [1797610501.502066057] [waypoint_runner]: 第 3 个路点超过硬超时（32.9s）
+[ERROR] [1797610501.602106495] [waypoint_runner]: 第 3 个路点超过硬超时（33.0s）
+[ERROR] [1797610501.702208313] [waypoint_runner]: 第 3 个路点超过硬超时（33.1s）
+[ERROR] [1797610501.802654341] [waypoint_runner]: 第 3 个路点超过硬超时（33.2s）
+[ERROR] [1797610501.904244624] [waypoint_runner]: 第 3 个路点超过硬超时（33.3s）
+[ERROR] [1797610502.002167814] [waypoint_runner]: 第 3 个路点超过硬超时（33.4s）
+[ERROR] [1797610502.102268536] [waypoint_runner]: 第 3 个路点超过硬超时（33.5s）
+[ERROR] [1797610502.202244631] [waypoint_runner]: 第 3 个路点超过硬超时（33.6s）
+[ERROR] [1797610502.303655587] [waypoint_runner]: 第 3 个路点超过硬超时（33.7s）
+[ERROR] [1797610502.402501522] [waypoint_runner]: 第 3 个路点超过硬超时（33.8s）
+[ERROR] [1797610502.502118327] [waypoint_runner]: 第 3 个路点超过硬超时（33.9s）
+[ERROR] [1797610502.602257843] [waypoint_runner]: 第 3 个路点超过硬超时（34.0s）
+[ERROR] [1797610502.702249747] [waypoint_runner]: 第 3 个路点超过硬超时（34.1s）
+[ERROR] [1797610502.802057723] [waypoint_runner]: 第 3 个路点超过硬超时（34.2s）
+[ERROR] [1797610502.902685966] [waypoint_runner]: 第 3 个路点超过硬超时（34.3s）
+[ERROR] [1797610503.002409182] [waypoint_runner]: 第 3 个路点超过硬超时（34.4s）
+[ERROR] [1797610503.102238828] [waypoint_runner]: 第 3 个路点超过硬超时（34.5s）
+[ERROR] [1797610503.202181004] [waypoint_runner]: 第 3 个路点超过硬超时（34.6s）
+[ERROR] [1797610503.302051282] [waypoint_runner]: 第 3 个路点超过硬超时（34.7s）
+[ERROR] [1797610503.402218057] [waypoint_runner]: 第 3 个路点超过硬超时（34.8s）
+[ERROR] [1797610503.503758163] [waypoint_runner]: 第 3 个路点超过硬超时（34.9s）
+[ERROR] [1797610503.602439205] [waypoint_runner]: 第 3 个路点超过硬超时（35.0s）
+[ERROR] [1797610503.704589035] [waypoint_runner]: 第 3 个路点超过硬超时（35.1s）
+[ERROR] [1797610503.803153091] [waypoint_runner]: 第 3 个路点超过硬超时（35.2s）
+[ERROR] [1797610503.905439850] [waypoint_runner]: 第 3 个路点超过硬超时（35.3s）
+[ERROR] [1797610504.002370867] [waypoint_runner]: 第 3 个路点超过硬超时（35.4s）
+[ERROR] [1797610504.103827332] [waypoint_runner]: 第 3 个路点超过硬超时（35.5s）
+[ERROR] [1797610504.203506135] [waypoint_runner]: 第 3 个路点超过硬超时（35.6s）
+[ERROR] [1797610504.304729868] [waypoint_runner]: 第 3 个路点超过硬超时（35.7s）
+[ERROR] [1797610504.402508701] [waypoint_runner]: 第 3 个路点超过硬超时（35.8s）
+[ERROR] [1797610504.503686113] [waypoint_runner]: 第 3 个路点超过硬超时（35.9s）
+[ERROR] [1797610504.602092081] [waypoint_runner]: 第 3 个路点超过硬超时（36.0s）
+[ERROR] [1797610504.702124792] [waypoint_runner]: 第 3 个路点超过硬超时（36.1s）
+[ERROR] [1797610504.802220483] [waypoint_runner]: 第 3 个路点超过硬超时（36.2s）
+[ERROR] [1797610504.902219205] [waypoint_runner]: 第 3 个路点超过硬超时（36.3s）
+[ERROR] [1797610505.002260713] [waypoint_runner]: 第 3 个路点超过硬超时（36.4s）
+[ERROR] [1797610505.102461974] [waypoint_runner]: 第 3 个路点超过硬超时（36.5s）
+[ERROR] [1797610505.202114162] [waypoint_runner]: 第 3 个路点超过硬超时（36.6s）
+[ERROR] [1797610505.303143991] [waypoint_runner]: 第 3 个路点超过硬超时（36.7s）
+[ERROR] [1797610505.402160632] [waypoint_runner]: 第 3 个路点超过硬超时（36.8s）
+[ERROR] [1797610505.502053237] [waypoint_runner]: 第 3 个路点超过硬超时（36.9s）
+[ERROR] [1797610505.602157188] [waypoint_runner]: 第 3 个路点超过硬超时（37.0s）
+[ERROR] [1797610505.702823170] [waypoint_runner]: 第 3 个路点超过硬超时（37.1s）
+[ERROR] [1797610505.803719590] [waypoint_runner]: 第 3 个路点超过硬超时（37.2s）
+[ERROR] [1797610505.902235029] [waypoint_runner]: 第 3 个路点超过硬超时（37.3s）
+[ERROR] [1797610506.002302687] [waypoint_runner]: 第 3 个路点超过硬超时（37.4s）
+[ERROR] [1797610506.103129441] [waypoint_runner]: 第 3 个路点超过硬超时（37.5s）
+[ERROR] [1797610506.202573354] [waypoint_runner]: 第 3 个路点超过硬超时（37.6s）
+[ERROR] [1797610506.303647184] [waypoint_runner]: 第 3 个路点超过硬超时（37.7s）
+[ERROR] [1797610506.402040724] [waypoint_runner]: 第 3 个路点超过硬超时（37.8s）
+[ERROR] [1797610506.502088087] [waypoint_runner]: 第 3 个路点超过硬超时（37.9s）
+[ERROR] [1797610506.602468129] [waypoint_runner]: 第 3 个路点超过硬超时（38.0s）
+[ERROR] [1797610506.703178827] [waypoint_runner]: 第 3 个路点超过硬超时（38.1s）
+[ERROR] [1797610506.803625494] [waypoint_runner]: 第 3 个路点超过硬超时（38.2s）
+[ERROR] [1797610506.902322419] [waypoint_runner]: 第 3 个路点超过硬超时（38.3s）
+[ERROR] [1797610507.002550166] [waypoint_runner]: 第 3 个路点超过硬超时（38.4s）
+[ERROR] [1797610507.103260264] [waypoint_runner]: 第 3 个路点超过硬超时（38.5s）
+[ERROR] [1797610507.202026377] [waypoint_runner]: 第 3 个路点超过硬超时（38.6s）
+[ERROR] [1797610507.302483944] [waypoint_runner]: 第 3 个路点超过硬超时（38.7s）
+[ERROR] [1797610507.402119209] [waypoint_runner]: 第 3 个路点超过硬超时（38.8s）
+[ERROR] [1797610507.505730697] [waypoint_runner]: 第 3 个路点超过硬超时（38.9s）
+[ERROR] [1797610507.602053715] [waypoint_runner]: 第 3 个路点超过硬超时（39.0s）
+[ERROR] [1797610507.702113418] [waypoint_runner]: 第 3 个路点超过硬超时（39.1s）
+[ERROR] [1797610507.804726215] [waypoint_runner]: 第 3 个路点超过硬超时（39.2s）
+[ERROR] [1797610507.902396964] [waypoint_runner]: 第 3 个路点超过硬超时（39.3s）
+[ERROR] [1797610508.003728014] [waypoint_runner]: 第 3 个路点超过硬超时（39.4s）
+[ERROR] [1797610508.102332488] [waypoint_runner]: 第 3 个路点超过硬超时（39.5s）
+[ERROR] [1797610508.202292211] [waypoint_runner]: 第 3 个路点超过硬超时（39.6s）
+[ERROR] [1797610508.303825496] [waypoint_runner]: 第 3 个路点超过硬超时（39.7s）
+[ERROR] [1797610508.402116626] [waypoint_runner]: 第 3 个路点超过硬超时（39.8s）
+[ERROR] [1797610508.502072692] [waypoint_runner]: 第 3 个路点超过硬超时（39.9s）
+[ERROR] [1797610508.602116910] [waypoint_runner]: 第 3 个路点超过硬超时（40.0s）
+[ERROR] [1797610508.703952699] [waypoint_runner]: 第 3 个路点超过硬超时（40.1s）
+[ERROR] [1797610508.804700460] [waypoint_runner]: 第 3 个路点超过硬超时（40.2s）
+[ERROR] [1797610508.902078307] [waypoint_runner]: 第 3 个路点超过硬超时（40.3s）
+[ERROR] [1797610509.002289250] [waypoint_runner]: 第 3 个路点超过硬超时（40.4s）
+[ERROR] [1797610509.102122320] [waypoint_runner]: 第 3 个路点超过硬超时（40.5s）
+[ERROR] [1797610509.203712403] [waypoint_runner]: 第 3 个路点超过硬超时（40.6s）
+[ERROR] [1797610509.302207023] [waypoint_runner]: 第 3 个路点超过硬超时（40.7s）
+[ERROR] [1797610509.402125519] [waypoint_runner]: 第 3 个路点超过硬超时（40.8s）
+[ERROR] [1797610509.503036154] [waypoint_runner]: 第 3 个路点超过硬超时（40.9s）
+[ERROR] [1797610509.602056408] [waypoint_runner]: 第 3 个路点超过硬超时（41.0s）
+[ERROR] [1797610509.702664834] [waypoint_runner]: 第 3 个路点超过硬超时（41.1s）
+[ERROR] [1797610509.802757544] [waypoint_runner]: 第 3 个路点超过硬超时（41.2s）
+[ERROR] [1797610509.902118043] [waypoint_runner]: 第 3 个路点超过硬超时（41.3s）
+[ERROR] [1797610510.002204267] [waypoint_runner]: 第 3 个路点超过硬超时（41.4s）
+[ERROR] [1797610510.102101463] [waypoint_runner]: 第 3 个路点超过硬超时（41.5s）
+[ERROR] [1797610510.202047923] [waypoint_runner]: 第 3 个路点超过硬超时（41.6s）
+[ERROR] [1797610510.302088465] [waypoint_runner]: 第 3 个路点超过硬超时（41.7s）
+[ERROR] [1797610510.403128320] [waypoint_runner]: 第 3 个路点超过硬超时（41.8s）
+[ERROR] [1797610510.502079881] [waypoint_runner]: 第 3 个路点超过硬超时（41.9s）
+[ERROR] [1797610510.603255219] [waypoint_runner]: 第 3 个路点超过硬超时（42.0s）
+[ERROR] [1797610510.703691376] [waypoint_runner]: 第 3 个路点超过硬超时（42.1s）
+[ERROR] [1797610510.802196847] [waypoint_runner]: 第 3 个路点超过硬超时（42.2s）
+[ERROR] [1797610510.903762255] [waypoint_runner]: 第 3 个路点超过硬超时（42.3s）
+[ERROR] [1797610511.002325911] [waypoint_runner]: 第 3 个路点超过硬超时（42.4s）
+[ERROR] [1797610511.102087911] [waypoint_runner]: 第 3 个路点超过硬超时（42.5s）
+[ERROR] [1797610511.202068466] [waypoint_runner]: 第 3 个路点超过硬超时（42.6s）
+[ERROR] [1797610511.302078138] [waypoint_runner]: 第 3 个路点超过硬超时（42.7s）
+[ERROR] [1797610511.402436150] [waypoint_runner]: 第 3 个路点超过硬超时（42.8s）
+[ERROR] [1797610511.502838022] [waypoint_runner]: 第 3 个路点超过硬超时（42.9s）
+[ERROR] [1797610511.602576620] [waypoint_runner]: 第 3 个路点超过硬超时（43.0s）
+[ERROR] [1797610511.702080392] [waypoint_runner]: 第 3 个路点超过硬超时（43.1s）
+[ERROR] [1797610511.802082340] [waypoint_runner]: 第 3 个路点超过硬超时（43.2s）
+[ERROR] [1797610511.902121606] [waypoint_runner]: 第 3 个路点超过硬超时（43.3s）
+[ERROR] [1797610512.003831438] [waypoint_runner]: 第 3 个路点超过硬超时（43.4s）
+[ERROR] [1797610512.103329045] [waypoint_runner]: 第 3 个路点超过硬超时（43.5s）
+[ERROR] [1797610512.202168005] [waypoint_runner]: 第 3 个路点超过硬超时（43.6s）
+[ERROR] [1797610512.302142119] [waypoint_runner]: 第 3 个路点超过硬超时（43.7s）
+[ERROR] [1797610512.402411629] [waypoint_runner]: 第 3 个路点超过硬超时（43.8s）
+[ERROR] [1797610512.502052839] [waypoint_runner]: 第 3 个路点超过硬超时（43.9s）
+[ERROR] [1797610512.602720125] [waypoint_runner]: 第 3 个路点超过硬超时（44.0s）
+[ERROR] [1797610512.702048902] [waypoint_runner]: 第 3 个路点超过硬超时（44.1s）
+[ERROR] [1797610512.803679280] [waypoint_runner]: 第 3 个路点超过硬超时（44.2s）
+[ERROR] [1797610512.902221850] [waypoint_runner]: 第 3 个路点超过硬超时（44.3s）
+[ERROR] [1797610513.002133879] [waypoint_runner]: 第 3 个路点超过硬超时（44.4s）
+[ERROR] [1797610513.102224034] [waypoint_runner]: 第 3 个路点超过硬超时（44.5s）
+[ERROR] [1797610513.202115609] [waypoint_runner]: 第 3 个路点超过硬超时（44.6s）
+[ERROR] [1797610513.302252256] [waypoint_runner]: 第 3 个路点超过硬超时（44.7s）
+[ERROR] [1797610513.402640214] [waypoint_runner]: 第 3 个路点超过硬超时（44.8s）
+[ERROR] [1797610513.502224785] [waypoint_runner]: 第 3 个路点超过硬超时（44.9s）
+[ERROR] [1797610513.602153064] [waypoint_runner]: 第 3 个路点超过硬超时（45.0s）
+[ERROR] [1797610513.703866091] [waypoint_runner]: 第 3 个路点超过硬超时（45.1s）
+[ERROR] [1797610513.802224943] [waypoint_runner]: 第 3 个路点超过硬超时（45.2s）
+[ERROR] [1797610513.902540402] [waypoint_runner]: 第 3 个路点超过硬超时（45.3s）
+[ERROR] [1797610514.003819039] [waypoint_runner]: 第 3 个路点超过硬超时（45.4s）
+[ERROR] [1797610514.103394853] [waypoint_runner]: 第 3 个路点超过硬超时（45.5s）
+[ERROR] [1797610514.202162123] [waypoint_runner]: 第 3 个路点超过硬超时（45.6s）
+[ERROR] [1797610514.302062317] [waypoint_runner]: 第 3 个路点超过硬超时（45.7s）
+[ERROR] [1797610514.402084877] [waypoint_runner]: 第 3 个路点超过硬超时（45.8s）
+[ERROR] [1797610514.502437790] [waypoint_runner]: 第 3 个路点超过硬超时（45.9s）
+[ERROR] [1797610514.602038119] [waypoint_runner]: 第 3 个路点超过硬超时（46.0s）
+[ERROR] [1797610514.702088578] [waypoint_runner]: 第 3 个路点超过硬超时（46.1s）
+[ERROR] [1797610514.802050695] [waypoint_runner]: 第 3 个路点超过硬超时（46.2s）
+[ERROR] [1797610514.902052011] [waypoint_runner]: 第 3 个路点超过硬超时（46.3s）
+[ERROR] [1797610515.002050319] [waypoint_runner]: 第 3 个路点超过硬超时（46.4s）
+[ERROR] [1797610515.102031191] [waypoint_runner]: 第 3 个路点超过硬超时（46.5s）
+[ERROR] [1797610515.203726718] [waypoint_runner]: 第 3 个路点超过硬超时（46.6s）
+[ERROR] [1797610515.302047938] [waypoint_runner]: 第 3 个路点超过硬超时（46.7s）
+[ERROR] [1797610515.402166682] [waypoint_runner]: 第 3 个路点超过硬超时（46.8s）
+[ERROR] [1797610515.502908445] [waypoint_runner]: 第 3 个路点超过硬超时（46.9s）
+[ERROR] [1797610515.602878779] [waypoint_runner]: 第 3 个路点超过硬超时（47.0s）
+[ERROR] [1797610515.702087459] [waypoint_runner]: 第 3 个路点超过硬超时（47.1s）
+[ERROR] [1797610515.802311755] [waypoint_runner]: 第 3 个路点超过硬超时（47.2s）
+[ERROR] [1797610515.902328234] [waypoint_runner]: 第 3 个路点超过硬超时（47.3s）
+[ERROR] [1797610516.002241772] [waypoint_runner]: 第 3 个路点超过硬超时（47.4s）
+[ERROR] [1797610516.102131946] [waypoint_runner]: 第 3 个路点超过硬超时（47.5s）
+[ERROR] [1797610516.204783423] [waypoint_runner]: 第 3 个路点超过硬超时（47.6s）
+[ERROR] [1797610516.303742476] [waypoint_runner]: 第 3 个路点超过硬超时（47.7s）
+[ERROR] [1797610516.402103447] [waypoint_runner]: 第 3 个路点超过硬超时（47.8s）
+[ERROR] [1797610516.502120917] [waypoint_runner]: 第 3 个路点超过硬超时（47.9s）
+[ERROR] [1797610516.602144627] [waypoint_runner]: 第 3 个路点超过硬超时（48.0s）
+[ERROR] [1797610516.702072779] [waypoint_runner]: 第 3 个路点超过硬超时（48.1s）
+[ERROR] [1797610516.802064783] [waypoint_runner]: 第 3 个路点超过硬超时（48.2s）
+[ERROR] [1797610516.902077372] [waypoint_runner]: 第 3 个路点超过硬超时（48.3s）
+[ERROR] [1797610517.002119307] [waypoint_runner]: 第 3 个路点超过硬超时（48.4s）
+[ERROR] [1797610517.104875233] [waypoint_runner]: 第 3 个路点超过硬超时（48.5s）
+[ERROR] [1797610517.202048800] [waypoint_runner]: 第 3 个路点超过硬超时（48.6s）
+[ERROR] [1797610517.302174512] [waypoint_runner]: 第 3 个路点超过硬超时（48.7s）
+[ERROR] [1797610517.402108772] [waypoint_runner]: 第 3 个路点超过硬超时（48.8s）
+[ERROR] [1797610517.502369895] [waypoint_runner]: 第 3 个路点超过硬超时（48.9s）
+[ERROR] [1797610517.602187125] [waypoint_runner]: 第 3 个路点超过硬超时（49.0s）
+[ERROR] [1797610517.702072089] [waypoint_runner]: 第 3 个路点超过硬超时（49.1s）
+[ERROR] [1797610517.802166380] [waypoint_runner]: 第 3 个路点超过硬超时（49.2s）
+[ERROR] [1797610517.902094171] [waypoint_runner]: 第 3 个路点超过硬超时（49.3s）
+[ERROR] [1797610518.002053065] [waypoint_runner]: 第 3 个路点超过硬超时（49.4s）
+[ERROR] [1797610518.102630566] [waypoint_runner]: 第 3 个路点超过硬超时（49.5s）
+[ERROR] [1797610518.202427250] [waypoint_runner]: 第 3 个路点超过硬超时（49.6s）
+[ERROR] [1797610518.302472408] [waypoint_runner]: 第 3 个路点超过硬超时（49.7s）
+[ERROR] [1797610518.402066208] [waypoint_runner]: 第 3 个路点超过硬超时（49.8s）
+[ERROR] [1797610518.502818941] [waypoint_runner]: 第 3 个路点超过硬超时（49.9s）
+[ERROR] [1797610518.603968084] [waypoint_runner]: 第 3 个路点超过硬超时（50.0s）
+[ERROR] [1797610518.702103650] [waypoint_runner]: 第 3 个路点超过硬超时（50.1s）
+[ERROR] [1797610518.802787910] [waypoint_runner]: 第 3 个路点超过硬超时（50.2s）
+[ERROR] [1797610518.902241611] [waypoint_runner]: 第 3 个路点超过硬超时（50.3s）
+[ERROR] [1797610519.002348500] [waypoint_runner]: 第 3 个路点超过硬超时（50.4s）
+[ERROR] [1797610519.102384197] [waypoint_runner]: 第 3 个路点超过硬超时（50.5s）
+[ERROR] [1797610519.202066462] [waypoint_runner]: 第 3 个路点超过硬超时（50.6s）
+[ERROR] [1797610519.302438782] [waypoint_runner]: 第 3 个路点超过硬超时（50.7s）
+[ERROR] [1797610519.402015733] [waypoint_runner]: 第 3 个路点超过硬超时（50.8s）
+[ERROR] [1797610519.502573640] [waypoint_runner]: 第 3 个路点超过硬超时（50.9s）
+[ERROR] [1797610519.602152054] [waypoint_runner]: 第 3 个路点超过硬超时（51.0s）
+[ERROR] [1797610519.702600147] [waypoint_runner]: 第 3 个路点超过硬超时（51.1s）
+[ERROR] [1797610519.802189591] [waypoint_runner]: 第 3 个路点超过硬超时（51.2s）
+[ERROR] [1797610519.902156965] [waypoint_runner]: 第 3 个路点超过硬超时（51.3s）
+[ERROR] [1797610520.002471312] [waypoint_runner]: 第 3 个路点超过硬超时（51.4s）
+[ERROR] [1797610520.102078211] [waypoint_runner]: 第 3 个路点超过硬超时（51.5s）
+[ERROR] [1797610520.202660444] [waypoint_runner]: 第 3 个路点超过硬超时（51.6s）
+[ERROR] [1797610520.302124182] [waypoint_runner]: 第 3 个路点超过硬超时（51.7s）
+[ERROR] [1797610520.402091715] [waypoint_runner]: 第 3 个路点超过硬超时（51.8s）
+[ERROR] [1797610520.503878592] [waypoint_runner]: 第 3 个路点超过硬超时（51.9s）
+[ERROR] [1797610520.602361089] [waypoint_runner]: 第 3 个路点超过硬超时（52.0s）
+[ERROR] [1797610520.704943029] [waypoint_runner]: 第 3 个路点超过硬超时（52.1s）
+[ERROR] [1797610520.802186364] [waypoint_runner]: 第 3 个路点超过硬超时（52.2s）
+[ERROR] [1797610520.902070272] [waypoint_runner]: 第 3 个路点超过硬超时（52.3s）
+[ERROR] [1797610521.002317569] [waypoint_runner]: 第 3 个路点超过硬超时（52.4s）
+[ERROR] [1797610521.102543704] [waypoint_runner]: 第 3 个路点超过硬超时（52.5s）
+[ERROR] [1797610521.202047407] [waypoint_runner]: 第 3 个路点超过硬超时（52.6s）
+[ERROR] [1797610521.302056387] [waypoint_runner]: 第 3 个路点超过硬超时（52.7s）
+[ERROR] [1797610521.403816841] [waypoint_runner]: 第 3 个路点超过硬超时（52.8s）
+[ERROR] [1797610521.502430541] [waypoint_runner]: 第 3 个路点超过硬超时（52.9s）
+[ERROR] [1797610521.602054772] [waypoint_runner]: 第 3 个路点超过硬超时（53.0s）
+[ERROR] [1797610521.702092948] [waypoint_runner]: 第 3 个路点超过硬超时（53.1s）
+[ERROR] [1797610521.802132684] [waypoint_runner]: 第 3 个路点超过硬超时（53.2s）
+[ERROR] [1797610521.902713077] [waypoint_runner]: 第 3 个路点超过硬超时（53.3s）
+[ERROR] [1797610522.003065129] [waypoint_runner]: 第 3 个路点超过硬超时（53.4s）
+[ERROR] [1797610522.102253421] [waypoint_runner]: 第 3 个路点超过硬超时（53.5s）
+[ERROR] [1797610522.202110637] [waypoint_runner]: 第 3 个路点超过硬超时（53.6s）
+[ERROR] [1797610522.302333126] [waypoint_runner]: 第 3 个路点超过硬超时（53.7s）
+[ERROR] [1797610522.402079841] [waypoint_runner]: 第 3 个路点超过硬超时（53.8s）
+[ERROR] [1797610522.502092359] [waypoint_runner]: 第 3 个路点超过硬超时（53.9s）
+[ERROR] [1797610522.602110156] [waypoint_runner]: 第 3 个路点超过硬超时（54.0s）
+[ERROR] [1797610522.702092283] [waypoint_runner]: 第 3 个路点超过硬超时（54.1s）
+[ERROR] [1797610522.802159896] [waypoint_runner]: 第 3 个路点超过硬超时（54.2s）
+[ERROR] [1797610522.902111559] [waypoint_runner]: 第 3 个路点超过硬超时（54.3s）
+[ERROR] [1797610523.002853028] [waypoint_runner]: 第 3 个路点超过硬超时（54.4s）
+[ERROR] [1797610523.102068921] [waypoint_runner]: 第 3 个路点超过硬超时（54.5s）
+[ERROR] [1797610523.202183601] [waypoint_runner]: 第 3 个路点超过硬超时（54.6s）
+[ERROR] [1797610523.302112579] [waypoint_runner]: 第 3 个路点超过硬超时（54.7s）
+[ERROR] [1797610523.402050752] [waypoint_runner]: 第 3 个路点超过硬超时（54.8s）
+[ERROR] [1797610523.502106669] [waypoint_runner]: 第 3 个路点超过硬超时（54.9s）
+[ERROR] [1797610523.601974098] [waypoint_runner]: 第 3 个路点超过硬超时（55.0s）
+[ERROR] [1797610523.702062649] [waypoint_runner]: 第 3 个路点超过硬超时（55.1s）
+[ERROR] [1797610523.802615585] [waypoint_runner]: 第 3 个路点超过硬超时（55.2s）
+[ERROR] [1797610523.903629534] [waypoint_runner]: 第 3 个路点超过硬超时（55.3s）
+[ERROR] [1797610524.002090366] [waypoint_runner]: 第 3 个路点超过硬超时（55.4s）
+[ERROR] [1797610524.102396887] [waypoint_runner]: 第 3 个路点超过硬超时（55.5s）
+[ERROR] [1797610524.202083481] [waypoint_runner]: 第 3 个路点超过硬超时（55.6s）
+[ERROR] [1797610524.302341591] [waypoint_runner]: 第 3 个路点超过硬超时（55.7s）
+[ERROR] [1797610524.404695182] [waypoint_runner]: 第 3 个路点超过硬超时（55.8s）
+[ERROR] [1797610524.502114226] [waypoint_runner]: 第 3 个路点超过硬超时（55.9s）
+[ERROR] [1797610524.602037316] [waypoint_runner]: 第 3 个路点超过硬超时（56.0s）
+[ERROR] [1797610524.703804321] [waypoint_runner]: 第 3 个路点超过硬超时（56.1s）
+[ERROR] [1797610524.802070266] [waypoint_runner]: 第 3 个路点超过硬超时（56.2s）
+[ERROR] [1797610524.902662607] [waypoint_runner]: 第 3 个路点超过硬超时（56.3s）
+[ERROR] [1797610525.002147069] [waypoint_runner]: 第 3 个路点超过硬超时（56.4s）
+[ERROR] [1797610525.102098349] [waypoint_runner]: 第 3 个路点超过硬超时（56.5s）
+[ERROR] [1797610525.202061879] [waypoint_runner]: 第 3 个路点超过硬超时（56.6s）
+[ERROR] [1797610525.302220003] [waypoint_runner]: 第 3 个路点超过硬超时（56.7s）
+[ERROR] [1797610525.403795373] [waypoint_runner]: 第 3 个路点超过硬超时（56.8s）
+[ERROR] [1797610525.502047815] [waypoint_runner]: 第 3 个路点超过硬超时（56.9s）
+[ERROR] [1797610525.602174423] [waypoint_runner]: 第 3 个路点超过硬超时（57.0s）
+[ERROR] [1797610525.702115164] [waypoint_runner]: 第 3 个路点超过硬超时（57.1s）
+[ERROR] [1797610525.802595203] [waypoint_runner]: 第 3 个路点超过硬超时（57.2s）
+[ERROR] [1797610525.902570543] [waypoint_runner]: 第 3 个路点超过硬超时（57.3s）
+[ERROR] [1797610526.002057696] [waypoint_runner]: 第 3 个路点超过硬超时（57.4s）
+[ERROR] [1797610526.102252644] [waypoint_runner]: 第 3 个路点超过硬超时（57.5s）
+[ERROR] [1797610526.203757008] [waypoint_runner]: 第 3 个路点超过硬超时（57.6s）
+[ERROR] [1797610526.302488802] [waypoint_runner]: 第 3 个路点超过硬超时（57.7s）
+[ERROR] [1797610526.402387063] [waypoint_runner]: 第 3 个路点超过硬超时（57.8s）
+[ERROR] [1797610526.502150640] [waypoint_runner]: 第 3 个路点超过硬超时（57.9s）
+[ERROR] [1797610526.602289195] [waypoint_runner]: 第 3 个路点超过硬超时（58.0s）
+[ERROR] [1797610526.702181408] [waypoint_runner]: 第 3 个路点超过硬超时（58.1s）
+[ERROR] [1797610526.802802825] [waypoint_runner]: 第 3 个路点超过硬超时（58.2s）
+[ERROR] [1797610526.904856170] [waypoint_runner]: 第 3 个路点超过硬超时（58.3s）
+[ERROR] [1797610527.002118630] [waypoint_runner]: 第 3 个路点超过硬超时（58.4s）
+[ERROR] [1797610527.102242467] [waypoint_runner]: 第 3 个路点超过硬超时（58.5s）
+[ERROR] [1797610527.202392952] [waypoint_runner]: 第 3 个路点超过硬超时（58.6s）
+[ERROR] [1797610527.302088971] [waypoint_runner]: 第 3 个路点超过硬超时（58.7s）
+[ERROR] [1797610527.402442630] [waypoint_runner]: 第 3 个路点超过硬超时（58.8s）
+[ERROR] [1797610527.503839790] [waypoint_runner]: 第 3 个路点超过硬超时（58.9s）
+[ERROR] [1797610527.602069848] [waypoint_runner]: 第 3 个路点超过硬超时（59.0s）
+[ERROR] [1797610527.702230939] [waypoint_runner]: 第 3 个路点超过硬超时（59.1s）
+[ERROR] [1797610527.805692946] [waypoint_runner]: 第 3 个路点超过硬超时（59.2s）
+[ERROR] [1797610527.902231209] [waypoint_runner]: 第 3 个路点超过硬超时（59.3s）
+[ERROR] [1797610528.002087218] [waypoint_runner]: 第 3 个路点超过硬超时（59.4s）
+[ERROR] [1797610528.102076616] [waypoint_runner]: 第 3 个路点超过硬超时（59.5s）
+[ERROR] [1797610528.202085190] [waypoint_runner]: 第 3 个路点超过硬超时（59.6s）
+[ERROR] [1797610528.302332168] [waypoint_runner]: 第 3 个路点超过硬超时（59.7s）
+[ERROR] [1797610528.402162546] [waypoint_runner]: 第 3 个路点超过硬超时（59.8s）
+[ERROR] [1797610528.502120750] [waypoint_runner]: 第 3 个路点超过硬超时（59.9s）
+[ERROR] [1797610528.602144117] [waypoint_runner]: 第 3 个路点超过硬超时（60.0s）
+[ERROR] [1797610528.704338047] [waypoint_runner]: 第 3 个路点超过硬超时（60.1s）
+[ERROR] [1797610528.802292470] [waypoint_runner]: 第 3 个路点超过硬超时（60.2s）
+[ERROR] [1797610528.902641420] [waypoint_runner]: 第 3 个路点超过硬超时（60.3s）
+[ERROR] [1797610529.002129833] [waypoint_runner]: 第 3 个路点超过硬超时（60.4s）
+[ERROR] [1797610529.103222242] [waypoint_runner]: 第 3 个路点超过硬超时（60.5s）
+[ERROR] [1797610529.202537055] [waypoint_runner]: 第 3 个路点超过硬超时（60.6s）
+[ERROR] [1797610529.302174091] [waypoint_runner]: 第 3 个路点超过硬超时（60.7s）
+[ERROR] [1797610529.402172232] [waypoint_runner]: 第 3 个路点超过硬超时（60.8s）
+[ERROR] [1797610529.502212476] [waypoint_runner]: 第 3 个路点超过硬超时（60.9s）
+[ERROR] [1797610529.602127269] [waypoint_runner]: 第 3 个路点超过硬超时（61.0s）
+[ERROR] [1797610529.704095424] [waypoint_runner]: 第 3 个路点超过硬超时（61.1s）
+[ERROR] [1797610529.802798774] [waypoint_runner]: 第 3 个路点超过硬超时（61.2s）
+[ERROR] [1797610529.902034266] [waypoint_runner]: 第 3 个路点超过硬超时（61.3s）
+[ERROR] [1797610530.002258128] [waypoint_runner]: 第 3 个路点超过硬超时（61.4s）
+[ERROR] [1797610530.102212091] [waypoint_runner]: 第 3 个路点超过硬超时（61.5s）
+[ERROR] [1797610530.202758034] [waypoint_runner]: 第 3 个路点超过硬超时（61.6s）
+[ERROR] [1797610530.303471508] [waypoint_runner]: 第 3 个路点超过硬超时（61.7s）
+[ERROR] [1797610530.402383518] [waypoint_runner]: 第 3 个路点超过硬超时（61.8s）
+[ERROR] [1797610530.502700915] [waypoint_runner]: 第 3 个路点超过硬超时（61.9s）
+[ERROR] [1797610530.602219851] [waypoint_runner]: 第 3 个路点超过硬超时（62.0s）
+[ERROR] [1797610530.702079334] [waypoint_runner]: 第 3 个路点超过硬超时（62.1s）
+[ERROR] [1797610530.802088997] [waypoint_runner]: 第 3 个路点超过硬超时（62.2s）
+[ERROR] [1797610530.903311016] [waypoint_runner]: 第 3 个路点超过硬超时（62.3s）
+[ERROR] [1797610531.002069656] [waypoint_runner]: 第 3 个路点超过硬超时（62.4s）
+[ERROR] [1797610531.102080687] [waypoint_runner]: 第 3 个路点超过硬超时（62.5s）
+[ERROR] [1797610531.202304018] [waypoint_runner]: 第 3 个路点超过硬超时（62.6s）
+[ERROR] [1797610531.302109985] [waypoint_runner]: 第 3 个路点超过硬超时（62.7s）
+[ERROR] [1797610531.402499108] [waypoint_runner]: 第 3 个路点超过硬超时（62.8s）
+[ERROR] [1797610531.503251052] [waypoint_runner]: 第 3 个路点超过硬超时（62.9s）
+[ERROR] [1797610531.602118434] [waypoint_runner]: 第 3 个路点超过硬超时（63.0s）
+[ERROR] [1797610531.702436129] [waypoint_runner]: 第 3 个路点超过硬超时（63.1s）
+[ERROR] [1797610531.802051422] [waypoint_runner]: 第 3 个路点超过硬超时（63.2s）
+[ERROR] [1797610531.902238330] [waypoint_runner]: 第 3 个路点超过硬超时（63.3s）
+[ERROR] [1797610532.002087244] [waypoint_runner]: 第 3 个路点超过硬超时（63.4s）
+[ERROR] [1797610532.103150130] [waypoint_runner]: 第 3 个路点超过硬超时（63.5s）
+[ERROR] [1797610532.202068998] [waypoint_runner]: 第 3 个路点超过硬超时（63.6s）
+[ERROR] [1797610532.302039813] [waypoint_runner]: 第 3 个路点超过硬超时（63.7s）
+[ERROR] [1797610532.402792507] [waypoint_runner]: 第 3 个路点超过硬超时（63.8s）
+[ERROR] [1797610532.502441560] [waypoint_runner]: 第 3 个路点超过硬超时（63.9s）
+[ERROR] [1797610532.602799790] [waypoint_runner]: 第 3 个路点超过硬超时（64.0s）
+[ERROR] [1797610532.702165263] [waypoint_runner]: 第 3 个路点超过硬超时（64.1s）
+[ERROR] [1797610532.803465952] [waypoint_runner]: 第 3 个路点超过硬超时（64.2s）
+[ERROR] [1797610532.902072305] [waypoint_runner]: 第 3 个路点超过硬超时（64.3s）
+[ERROR] [1797610533.002937398] [waypoint_runner]: 第 3 个路点超过硬超时（64.4s）
+[ERROR] [1797610533.102701331] [waypoint_runner]: 第 3 个路点超过硬超时（64.5s）
+[ERROR] [1797610533.202255578] [waypoint_runner]: 第 3 个路点超过硬超时（64.6s）
+[ERROR] [1797610533.302101864] [waypoint_runner]: 第 3 个路点超过硬超时（64.7s）
+[ERROR] [1797610533.405390326] [waypoint_runner]: 第 3 个路点超过硬超时（64.8s）
+[ERROR] [1797610533.502157198] [waypoint_runner]: 第 3 个路点超过硬超时（64.9s）
+[ERROR] [1797610533.602132699] [waypoint_runner]: 第 3 个路点超过硬超时（65.0s）
+[ERROR] [1797610533.702124900] [waypoint_runner]: 第 3 个路点超过硬超时（65.1s）
+[ERROR] [1797610533.802080759] [waypoint_runner]: 第 3 个路点超过硬超时（65.2s）
+[ERROR] [1797610533.902333637] [waypoint_runner]: 第 3 个路点超过硬超时（65.3s）
+[ERROR] [1797610534.003815960] [waypoint_runner]: 第 3 个路点超过硬超时（65.4s）
+[ERROR] [1797610534.102369352] [waypoint_runner]: 第 3 个路点超过硬超时（65.5s）
+[ERROR] [1797610534.202269379] [waypoint_runner]: 第 3 个路点超过硬超时（65.6s）
+[ERROR] [1797610534.302237121] [waypoint_runner]: 第 3 个路点超过硬超时（65.7s）
+[ERROR] [1797610534.402538798] [waypoint_runner]: 第 3 个路点超过硬超时（65.8s）
+[ERROR] [1797610534.503719474] [waypoint_runner]: 第 3 个路点超过硬超时（65.9s）
+[ERROR] [1797610534.602279069] [waypoint_runner]: 第 3 个路点超过硬超时（66.0s）
+[ERROR] [1797610534.702228607] [waypoint_runner]: 第 3 个路点超过硬超时（66.1s）
+[ERROR] [1797610534.802018466] [waypoint_runner]: 第 3 个路点超过硬超时（66.2s）
+[ERROR] [1797610534.902182620] [waypoint_runner]: 第 3 个路点超过硬超时（66.3s）
+[ERROR] [1797610535.002334036] [waypoint_runner]: 第 3 个路点超过硬超时（66.4s）
+[ERROR] [1797610535.102710602] [waypoint_runner]: 第 3 个路点超过硬超时（66.5s）
+[ERROR] [1797610535.202118532] [waypoint_runner]: 第 3 个路点超过硬超时（66.6s）
+[ERROR] [1797610535.302100112] [waypoint_runner]: 第 3 个路点超过硬超时（66.7s）
+[ERROR] [1797610535.402047291] [waypoint_runner]: 第 3 个路点超过硬超时（66.8s）
+[ERROR] [1797610535.502860305] [waypoint_runner]: 第 3 个路点超过硬超时（66.9s）
+[ERROR] [1797610535.602316254] [waypoint_runner]: 第 3 个路点超过硬超时（67.0s）
+[ERROR] [1797610535.702805970] [waypoint_runner]: 第 3 个路点超过硬超时（67.1s）
+[ERROR] [1797610535.802129007] [waypoint_runner]: 第 3 个路点超过硬超时（67.2s）
+[ERROR] [1797610535.902649961] [waypoint_runner]: 第 3 个路点超过硬超时（67.3s）
+[ERROR] [1797610536.002045138] [waypoint_runner]: 第 3 个路点超过硬超时（67.4s）
+[ERROR] [1797610536.102243779] [waypoint_runner]: 第 3 个路点超过硬超时（67.5s）
+[ERROR] [1797610536.202125732] [waypoint_runner]: 第 3 个路点超过硬超时（67.6s）
+[ERROR] [1797610536.302099565] [waypoint_runner]: 第 3 个路点超过硬超时（67.7s）
+[ERROR] [1797610536.402247541] [waypoint_runner]: 第 3 个路点超过硬超时（67.8s）
+[ERROR] [1797610536.502348703] [waypoint_runner]: 第 3 个路点超过硬超时（67.9s）
+[ERROR] [1797610536.602094161] [waypoint_runner]: 第 3 个路点超过硬超时（68.0s）
+[ERROR] [1797610536.702221537] [waypoint_runner]: 第 3 个路点超过硬超时（68.1s）
+[ERROR] [1797610536.803634622] [waypoint_runner]: 第 3 个路点超过硬超时（68.2s）
+[ERROR] [1797610536.902079315] [waypoint_runner]: 第 3 个路点超过硬超时（68.3s）
+[ERROR] [1797610537.004723372] [waypoint_runner]: 第 3 个路点超过硬超时（68.4s）
+[ERROR] [1797610537.102101533] [waypoint_runner]: 第 3 个路点超过硬超时（68.5s）
+[ERROR] [1797610537.202701241] [waypoint_runner]: 第 3 个路点超过硬超时（68.6s）
+[ERROR] [1797610537.302093326] [waypoint_runner]: 第 3 个路点超过硬超时（68.7s）
+[ERROR] [1797610537.402175795] [waypoint_runner]: 第 3 个路点超过硬超时（68.8s）
+[ERROR] [1797610537.502077064] [waypoint_runner]: 第 3 个路点超过硬超时（68.9s）
+[ERROR] [1797610537.602058869] [waypoint_runner]: 第 3 个路点超过硬超时（69.0s）
+[ERROR] [1797610537.702097359] [waypoint_runner]: 第 3 个路点超过硬超时（69.1s）
+[ERROR] [1797610537.802063434] [waypoint_runner]: 第 3 个路点超过硬超时（69.2s）
+[ERROR] [1797610537.902342327] [waypoint_runner]: 第 3 个路点超过硬超时（69.3s）
+[ERROR] [1797610538.002416522] [waypoint_runner]: 第 3 个路点超过硬超时（69.4s）
+[ERROR] [1797610538.102106512] [waypoint_runner]: 第 3 个路点超过硬超时（69.5s）
+[ERROR] [1797610538.202137771] [waypoint_runner]: 第 3 个路点超过硬超时（69.6s）
+[ERROR] [1797610538.302165570] [waypoint_runner]: 第 3 个路点超过硬超时（69.7s）
+[ERROR] [1797610538.402054387] [waypoint_runner]: 第 3 个路点超过硬超时（69.8s）
+[ERROR] [1797610538.503825306] [waypoint_runner]: 第 3 个路点超过硬超时（69.9s）
+[ERROR] [1797610538.602071072] [waypoint_runner]: 第 3 个路点超过硬超时（70.0s）
+[ERROR] [1797610538.702835244] [waypoint_runner]: 第 3 个路点超过硬超时（70.1s）
+[ERROR] [1797610538.802647442] [waypoint_runner]: 第 3 个路点超过硬超时（70.2s）
+[ERROR] [1797610538.902866935] [waypoint_runner]: 第 3 个路点超过硬超时（70.3s）
+[ERROR] [1797610539.002589300] [waypoint_runner]: 第 3 个路点超过硬超时（70.4s）
+[ERROR] [1797610539.102241219] [waypoint_runner]: 第 3 个路点超过硬超时（70.5s）
+[ERROR] [1797610539.203711741] [waypoint_runner]: 第 3 个路点超过硬超时（70.6s）
+[ERROR] [1797610539.302468192] [waypoint_runner]: 第 3 个路点超过硬超时（70.7s）
+[ERROR] [1797610539.405160685] [waypoint_runner]: 第 3 个路点超过硬超时（70.8s）
+[ERROR] [1797610539.505130870] [waypoint_runner]: 第 3 个路点超过硬超时（70.9s）
+[ERROR] [1797610539.603014343] [waypoint_runner]: 第 3 个路点超过硬超时（71.0s）
+[ERROR] [1797610539.702314423] [waypoint_runner]: 第 3 个路点超过硬超时（71.1s）
+[ERROR] [1797610539.802111448] [waypoint_runner]: 第 3 个路点超过硬超时（71.2s）
+[ERROR] [1797610539.902196470] [waypoint_runner]: 第 3 个路点超过硬超时（71.3s）
+[ERROR] [1797610540.003597433] [waypoint_runner]: 第 3 个路点超过硬超时（71.4s）
+[ERROR] [1797610540.102098242] [waypoint_runner]: 第 3 个路点超过硬超时（71.5s）
+[ERROR] [1797610540.202369819] [waypoint_runner]: 第 3 个路点超过硬超时（71.6s）
+[ERROR] [1797610540.302079318] [waypoint_runner]: 第 3 个路点超过硬超时（71.7s）
+[ERROR] [1797610540.402083565] [waypoint_runner]: 第 3 个路点超过硬超时（71.8s）
+[ERROR] [1797610540.502123250] [waypoint_runner]: 第 3 个路点超过硬超时（71.9s）
+[ERROR] [1797610540.603122703] [waypoint_runner]: 第 3 个路点超过硬超时（72.0s）
+[ERROR] [1797610540.702085851] [waypoint_runner]: 第 3 个路点超过硬超时（72.1s）
+[ERROR] [1797610540.802253160] [waypoint_runner]: 第 3 个路点超过硬超时（72.2s）
+[ERROR] [1797610540.902099229] [waypoint_runner]: 第 3 个路点超过硬超时（72.3s）
+[ERROR] [1797610541.002094871] [waypoint_runner]: 第 3 个路点超过硬超时（72.4s）
+[ERROR] [1797610541.102079089] [waypoint_runner]: 第 3 个路点超过硬超时（72.5s）
+[ERROR] [1797610541.202101349] [waypoint_runner]: 第 3 个路点超过硬超时（72.6s）
+[ERROR] [1797610541.303647952] [waypoint_runner]: 第 3 个路点超过硬超时（72.7s）
+[ERROR] [1797610541.402136119] [waypoint_runner]: 第 3 个路点超过硬超时（72.8s）
+[ERROR] [1797610541.502028775] [waypoint_runner]: 第 3 个路点超过硬超时（72.9s）
+[ERROR] [1797610541.606065267] [waypoint_runner]: 第 3 个路点超过硬超时（73.0s）
+[ERROR] [1797610541.702051466] [waypoint_runner]: 第 3 个路点超过硬超时（73.1s）
+[ERROR] [1797610541.802788752] [waypoint_runner]: 第 3 个路点超过硬超时（73.2s）
+[ERROR] [1797610541.902284536] [waypoint_runner]: 第 3 个路点超过硬超时（73.3s）
+[ERROR] [1797610542.002292329] [waypoint_runner]: 第 3 个路点超过硬超时（73.4s）
+[ERROR] [1797610542.102183660] [waypoint_runner]: 第 3 个路点超过硬超时（73.5s）
+[ERROR] [1797610542.202041719] [waypoint_runner]: 第 3 个路点超过硬超时（73.6s）
+[ERROR] [1797610542.302134076] [waypoint_runner]: 第 3 个路点超过硬超时（73.7s）
+[ERROR] [1797610542.402068418] [waypoint_runner]: 第 3 个路点超过硬超时（73.8s）
+[ERROR] [1797610542.502070772] [waypoint_runner]: 第 3 个路点超过硬超时（73.9s）
+[ERROR] [1797610542.602071569] [waypoint_runner]: 第 3 个路点超过硬超时（74.0s）
+[ERROR] [1797610542.702375445] [waypoint_runner]: 第 3 个路点超过硬超时（74.1s）
+[ERROR] [1797610542.803170224] [waypoint_runner]: 第 3 个路点超过硬超时（74.2s）
+[ERROR] [1797610542.902076189] [waypoint_runner]: 第 3 个路点超过硬超时（74.3s）
+[ERROR] [1797610543.002077556] [waypoint_runner]: 第 3 个路点超过硬超时（74.4s）
+[ERROR] [1797610543.102248605] [waypoint_runner]: 第 3 个路点超过硬超时（74.5s）
+[ERROR] [1797610543.202063832] [waypoint_runner]: 第 3 个路点超过硬超时（74.6s）
+[ERROR] [1797610543.302080873] [waypoint_runner]: 第 3 个路点超过硬超时（74.7s）
+[ERROR] [1797610543.402153539] [waypoint_runner]: 第 3 个路点超过硬超时（74.8s）
+[ERROR] [1797610543.502044532] [waypoint_runner]: 第 3 个路点超过硬超时（74.9s）
+[ERROR] [1797610543.603728246] [waypoint_runner]: 第 3 个路点超过硬超时（75.0s）
+[ERROR] [1797610543.702533222] [waypoint_runner]: 第 3 个路点超过硬超时（75.1s）
+[ERROR] [1797610543.802097603] [waypoint_runner]: 第 3 个路点超过硬超时（75.2s）
+[ERROR] [1797610543.902815954] [waypoint_runner]: 第 3 个路点超过硬超时（75.3s）
+[ERROR] [1797610544.002883137] [waypoint_runner]: 第 3 个路点超过硬超时（75.4s）
+[ERROR] [1797610544.103774551] [waypoint_runner]: 第 3 个路点超过硬超时（75.5s）
+[ERROR] [1797610544.202085737] [waypoint_runner]: 第 3 个路点超过硬超时（75.6s）

@@ -1,0 +1,14 @@
+--- src/hw-tmp/pb2025_nav_bringup/CMakeLists.txt	2026-12-19 12:14:28.527203017 +0800
++++ src/pb2025_sentry_nav/pb2025_nav_bringup/CMakeLists.txt	2026-12-18 21:45:13.249443886 +0800
+@@ -13,6 +13,11 @@
+   ament_lint_auto_find_test_dependencies()
+ endif()
+ 
++install(PROGRAMS
++  scripts/waypoint_nav.py
++  DESTINATION lib/${PROJECT_NAME}
++)
++
+ ament_auto_package(
+   INSTALL_TO_SHARE
+   launch
